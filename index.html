@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Gods and their Game</title>
+<meta name="claude:search" content="The Gods and their Game, a 3D role-playing game in the browser. Make a human, wolf-folk or kitsune, be born in Middle or summoned by a god, and visit Town and the sundial city Nus Yar. Fight through the tombs Middle of Nowhere and Overexposure, and beat the Mapmaker, the Burned Shadow and The Burning Light. It has levels, gear, skills, difficulty choices and saved games.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:wght@700&family=Alegreya+Sans:wght@500;700&family=Noto+Sans:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The game world"></canvas>
+<div id="float" aria-hidden="true"></div>
+<div id="hurt" aria-hidden="true"></div>
+
+<div id="hud">
+ <section id="me" aria-label="You">
+  <p><b id="who"></b><span id="lvl"></span></p>
+  <div class="bar"><i id="hp"></i><i id="sh"></i><span>Health</span><span id="hpn"></span></div>
+  <div class="bar en"><i id="en"></i><span>Energy</span><span id="enn"></span></div>
+  <div class="bar xp"><i id="xp"></i></div>
+ </section>
+ <section id="goal"><p id="quest"></p><div id="arrow"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2l7 18-7-4.500L5 20z" fill="currentColor"/></svg><span></span></div></section>
+ <nav id="top"><button type="button" id="bBag"><kbd>Tab</kbd>Bag</button><button type="button" id="bMap"><kbd>M</kbd>Map</button><button type="button" id="bTime"><kbd>T</kbd>Timeline</button><button type="button" id="bMenu"><kbd>Esc</kbd>Menu</button></nav>
+ <section id="boss" hidden><b id="bossname"></b> <small id="bosslvl"></small><div class="bar"><i id="bossbar"></i></div></section>
+ <div id="cross" aria-hidden="true"></div>
+ <button type="button" id="near" hidden><kbd>E</kbd><span></span></button>
+ <div id="skills"></div>
+ <div id="food"><span class="coin"><b id="gold"></b> gold</span><button type="button" id="eatA"><kbd>F</kbd><b id="apples"></b> apples</button><button type="button" id="eatC"><b id="cakes"></b> cheesecake</button><button type="button" id="foxB" hidden><kbd>G</kbd><span></span></button></div>
+ <div id="keys"></div><button type="button" id="showKeys" hidden>How to play</button>
+ <div id="stick"><i></i></div>
+ <div id="pads"><button type="button" id="tJump">Jump</button><button type="button" id="tDodge">Dodge</button><button type="button" id="tBlock">Block</button><button type="button" id="tHit">Hit</button></div>
+</div>
+<div id="place" aria-live="polite"></div>
+<div id="level"><b></b><span>You feel stronger</span></div>
+
+<section id="talk" class="sign" hidden><header><b id="talkWho"></b><span id="talkJob"></span></header><p id="talkText" aria-hidden="true"></p><p id="talkSay" class="sr" aria-live="polite"></p><div id="talkBtns"></div></section>
+
+<section id="title" class="screen">
+ <div class="hang"><h1>The Gods and their Game</h1></div>
+ <div id="slots"></div>
+</section>
+<section id="make" class="screen" hidden>
+ <div class="sheet"><header><h2 id="makeTitle"></h2><span id="makeStep"></span></header><div id="makeBody"></div><footer><button type="button" id="makeBack"></button><button type="button" id="makeNext" class="big"></button></footer></div>
+</section>
+
+<div id="shade" hidden><section id="panel" class="sign" role="dialog" aria-modal="true" aria-labelledby="panelTitle"><header><h2 id="panelTitle"></h2><button type="button" id="panelX">Close</button></header><div id="panelBody"></div></section></div>
+<div id="fade"><div id="fadeText"></div></div>
+<p id="loading" hidden>Waking everybody up…</p>
+<div id="notes" role="status"></div>
+<script src="three.min.js"></script>
+<script src="bake.js"></script>
+<script src="people.js"></script>
+<script src="monsters.js"></script>
+<script src="bosses.js"></script>
+<script src="fighters.js"></script>
+<script src="guards.js"></script>
+<script src="hunters.js"></script>
+<script src="tunnels.js"></script>
+<script src="gods.js"></script>
+<script src="buildings.js"></script>
+<script src="insides.js"></script>
+<script src="insides-gods.js"></script>
+<script src="insides-kit.js"></script>
+<script src="insides-temples.js"></script>
+<script src="insides-homes.js"></script>
+<script src="insides-tombs.js"></script>
+<script src="insides-shrines.js"></script>
+<script src="land.js"></script>
+<script src="util.js"></script>
+<script src="rim.js"></script>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="folk.js"></script>
+<script src="species.js"></script>
+<script src="classes.js"></script>
+<script src="later.js"></script>
+<script src="eyes.js"></script>
+<script src="fox.js"></script>
+<script src="hop.js"></script>
+<script src="game.js"></script>
+<script src="battle.js"></script>
+<script src="whale.js"></script>
+<script src="sea.js"></script>
+<script src="broken.js"></script>
+<script src="ui.js"></script>
+<script src="under.js"></script>
+<script src="gods-game.js"></script>
+<script src="night.js"></script>
+<script src="rooms.js"></script>
+<script src="leah.js"></script>
+<script src="timeline.js"></script>
+<script src="quiz.js"></script>
+<script src="godhood.js"></script>
+<script src="light.js"></script>
+<script src="critters.js"></script>
+<script src="realm.js"></script>
+<script src="freed.js"></script>
+<script src="hunted.js"></script>
+<script src="statue.js"></script>
+<script src="hen.js"></script>
+<script src="graves.js"></script>
+<script src="young.js"></script>
+<script src="wolf.js"></script>
+<script src="four.js"></script>
+<script src="young2.js"></script>
+<script src="above.js"></script>
+<script src="isle.js"></script>
+<script src="leftover.js"></script>
+<script src="ending.js"></script>
+<script src="piece.js"></script>
+<script src="again.js"></script>
+<script src="heard.js"></script>
+<script src="worn.js"></script>
+<script src="chairs.js"></script>
+<script src="farewell.js"></script>
+<script src="upstairs.js"></script>
+<script src="friends.js"></script>
+<script src="snowman.js"></script>
+<script src="drawer.js"></script>
+<script src="jobs.js"></script>
+<script src="jobs-places.js"></script>
+<script src="travel.js"></script>
+<script src="swift.js"></script>
+<script src="born.js"></script>
+<script src="freeplay.js"></script>
+<script src="heroes.js"></script>
+<script src="seconds.js"></script>
+<script src="summon-lines.js"></script>
+<script src="summon.js"></script>
+<script src="fog.js"></script>
+<script src="music.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
