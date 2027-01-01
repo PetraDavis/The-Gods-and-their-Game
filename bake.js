@@ -1,0 +1,1 @@
+const BAKE={q:1,get(P,raw){return P.locks||P.mesh||BAKE.q==1?raw(P):raw({...P,h:(P.h||.02)*BAKE.q})}};

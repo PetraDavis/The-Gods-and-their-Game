@@ -1,0 +1,3330 @@
+{
+"Warrior": [
+[
+"Cleave",
+"a wide swing that hits everyone in front",
+"swing;slash steel s1.25;ring sand s.8 n1;>hit*"
+],
+[
+"Shield Bash",
+"stuns one enemy",
+"punch p:shield;burst steel @a s.7;mark gold star @a t.15 turn;>stun"
+],
+[
+"War Cry",
+"raises your damage and draws enemies to you",
+"roar sword;ring red n3;drift red bang n12;aura red t.2;>turn*"
+],
+[
+"Shoulder Charge",
+"rush in and knock enemies down",
+"ram;trail steel;burst sand rock @a s.8;>down*"
+],
+[
+"Iron Stance",
+"take half damage for a few seconds",
+"guard;coat steel;dome steel t.1 s.95;ring steel n1 s.6;>none"
+],
+[
+"Ground Breaker",
+"crack the ground in a line",
+"over;crack fire s1.3;spikes stone line rock t.05;>up*"
+],
+[
+"Second Wind",
+"heal a third of your Health",
+"calm;aura heal plus;ring heal n2 s.6;hold heal heart t.1;>none"
+],
+[
+"Whirlwind",
+"spin and hit everything while moving",
+"spin;twister steel @me s1.5;slash steel n3 s1.2 low gap.22;>push*"
+],
+[
+"Unbreakable",
+"you can’t be stunned or knocked down",
+"roar;coat gold;armor gold shield n8;ring gold n1;>none"
+],
+[
+"Warlord’s Last Stand",
+"you can’t die for 10 seconds and hit twice as hard",
+"roar sword z1.15;aura red fire s1.4;edge red s1.3;clone red s1.7 thin;ring red n3 t.1;>fear*"
+]
+],
+"Rogue": [
+[
+"Backstab",
+"huge damage from behind",
+"sword blink p:dagger;cloud smoke @me s.6 d.8 t-.25;slash blood @a t.35 n2;mark blood skull @a t.4;>down r.4"
+],
+[
+"Smoke Bomb",
+"a cloud that hides you",
+"lob hide;ball smoke bomb @me lob d.3 t-.4;cloud smoke @me s1.35;>query*"
+],
+[
+"Shadow Step",
+"appear behind your target",
+"sneak blink p:dagger;pool ink @me t-.2 d.9;aura dark @a t.2 d1 s.8;slash dark @a t.45;>hit r.5"
+],
+[
+"Poisoned Edge",
+"your next hits poison",
+"swing p:dagger;edge poison s.6;aura poison drop @me s.7;slash poison t.35;>poison r.4"
+],
+[
+"Fan of Knives",
+"throw blades all around you",
+"spin p:dagger;ball steel dagger n9 round;slash steel low s.8;>hit*"
+],
+[
+"Pickpocket",
+"steal items or a buff mid-fight",
+"dash p:none;drain gold coin n8;hold gold key t.7 d1.2;>query r.1"
+],
+[
+"Tripwire",
+"a hidden line that trips and cuts",
+"sneak;path steel needle d.1;wrap steel needle n1 @all t.5;ball steel dot low s.3;>down* r.45"
+],
+[
+"Marked for Death",
+"one target takes extra damage",
+"point p:dagger;mark red target @a s1.4 turn;zone red @a s.7;ring red @a n2 s.4 t.2;>fear"
+],
+[
+"Vanish",
+"go invisible, even in the middle of a fight",
+"sneak hide;cloud smoke @me s.8 d1;burst smoke @me s.6;path smoke foot t.5;>query*"
+],
+[
+"Thousand Cuts",
+"time slows while you strike every enemy nearby",
+"dash p:dagger z1.1;sky dark clock;slash steel @all n8 gap.09;clone smoke n4 @all thin;burst blood @all s.5 t1.1;>down* r1.15"
+]
+],
+"Mage": [
+[
+"Fireball",
+"explodes where it lands",
+"cast p:staff;ball fire s1.25;burst fire t.36 s1.15;crack lava ringed @a t.36 s.7;>down* r.4"
+],
+[
+"Ice Spike",
+"pierces and slows",
+"cast p:staff;ball ice shard s1.5 thru;spikes ice t.32 s.7;aura ice @a snow t.4 s.8;>slow r.36"
+],
+[
+"Blink",
+"teleport a short distance",
+"calm blink p:staff;burst arc @me s.6 star;ring arc @far n2 s.5 t.1;>query*"
+],
+[
+"Chain Lightning",
+"jumps between enemies",
+"raise p:staff;zap zap n3 s1.4;burst zap @all s.45 t.15;>hit* r.12"
+],
+[
+"Mana Shield",
+"Energy absorbs damage instead of Health",
+"calm p:staff;dome arc full;orbit arc gem n6;>none"
+],
+[
+"Frost Ring",
+"freezes everyone close to you",
+"slam p:staff;ring ice n3 s1.35 snow;spikes ice wide n24 s.8 t.12;>ice* r.2"
+],
+[
+"Gravity Well",
+"pulls enemies into one spot",
+"raise p:staff;hold dark orb d.8;twister dark @a s1.5;burst dark @a s.7 t1.3;>pull*"
+],
+[
+"Firewall",
+"a burning wall that blocks a path",
+"raise p:staff;wall fire @a s1.25;crack fire t-.1;>burn*"
+],
+[
+"Spell Echo",
+"your next spell casts twice",
+"calm p:staff;clone arc n2;orbit arc book n2;ring arc n2 s.7;>none"
+],
+[
+"Meteor Storm",
+"burning rocks rain over a huge area",
+"raise p:staff z1.3;sky hell;rain fire lavarock n22 s1.6 d2;giant lava lavarock boom t1.1 s1.1;burst fire t1.42 s2;>down* r1.45"
+]
+],
+"Ranger": [
+[
+"Power Shot",
+"a charged arrow that hits hard",
+"bow;ball gold arrow s1.6;burst gold @a t.36 s.6;aura gold t-.5 d.7 s.6;>push r.38"
+],
+[
+"Snare Trap",
+"holds an enemy in place",
+"slam;zone leaf @a s.6;cage steel tooth t.3 s.8;wrap leaf @a t.4;>bind r.35"
+],
+[
+"Call Companion",
+"an animal fights beside you",
+"point;summon leaf wolf;drift leaf leaf n8;>hit r1"
+],
+[
+"Split Arrow",
+"one shot becomes five",
+"bow;ball holy arrow n5 s1.1;burst holy @all s.35 t.38;>hit* r.38"
+],
+[
+"Roll Shot",
+"dodge and fire at the same time",
+"hop p:bow;cloud sand @me s.5 d.7;ball gold arrow s1.2 t.1;burst gold t.46 s.4;>hit r.48"
+],
+[
+"Hawk Eye",
+"see enemies through walls and find weak points",
+"point p:bow;hold gold eye s1.3;mark red target @all turn t.3;ring gold n2 s1.4;>none"
+],
+[
+"Explosive Arrow",
+"sticks, then bursts",
+"bow;ball red arrow s1.3;mark red bomb @a body s.5 t.4 d.5;burst fire t.95 s1.35;>down* r1"
+],
+[
+"Wild Bond",
+"you and your companion both rage",
+"roar p:bow;summon red wolf guard s1.15;aura red @me;aura red @side;>fear*"
+],
+[
+"Arrow Rain",
+"covers a wide area in arrows",
+"bow z1.15;ball gold arrow n5 sky s1;rain gold arrow n40 stick t.45;>hit* r.7"
+],
+[
+"Heartseeker",
+"one giant arrow that passes through everything",
+"bow z1.2;aura gold s1.4 t-.6 d.9;ball holy arrow s4.5 thru slow t.1;burst holy @all t.8 s1;path holy t.3;>down* r.85"
+]
+],
+"Cleric": [
+[
+"Heal",
+"restore Health to you or an ally",
+"pray +ally p:staff;aura heal plus @both;ring heal @both s.5;>none"
+],
+[
+"Holy Bolt",
+"a beam of light, stronger against undead",
+"cast p:staff;beam holy;burst holy t.12 s.7 star;>hit r.12"
+],
+[
+"Light Shield",
+"a barrier that absorbs damage",
+"pray +ally;dome holy @both;>none"
+],
+[
+"Purify",
+"removes poison, curses and burns",
+"pray +ally;pillar holy @both up s.9;aura holy bubble @both;drift dark dot n8;>none"
+],
+[
+"Blessing",
+"raises everyone’s damage and Defense",
+"raise +ally p:staff;aura gold up @both;zone gold @both s.6 star;ring gold n2;>none"
+],
+[
+"Smite",
+"a pillar of light that stuns",
+"raise p:staff;pillar holy @a s1.6;mark gold star @a t.4 turn;>stun* r.1"
+],
+[
+"Sacred Ground",
+"a circle that heals allies and burns enemies",
+"slam +ally p:staff;zone holy @mid s2.3 star d2.2;aura heal plus @both t.2;aura fire @a t.3;>burn* r.4"
+],
+[
+"Guardian Light",
+"saves an ally from a killing blow",
+"pray +ally;dome gold @ally t.1;hold gold bigwing beh d.1;mark holy heart @ally;giant gold shield @ally s.35 h2.1 t-.1;>none"
+],
+[
+"Wings of Mercy",
+"fly to an ally and heal them",
+"fly +ally;hold holy bigwing beh s1.3 d2.2;aura heal plus @ally t.3;rain holy feather @ally n12 s.7;>none"
+],
+[
+"Miracle",
+"fully heals all allies and wipes away every curse",
+"raise +ally z1.2;sky holy sun;pillar holy @both s1.7 d2;rain heal plus n16 s.8 @ally d2;ring holy n4 s1.5;aura heal flower @both;>none"
+]
+],
+"Summoner": [
+[
+"Summon Imp",
+"a small fire-throwing helper",
+"point p:staff;zone hell @side s.5 d1;summon hell imp;ball fire @a t.8 s.8;burst fire t1.16 s.6;>burn r1.18"
+],
+[
+"Summon Guardian",
+"a tough stone helper that takes hits",
+"slam p:staff;zone stone @side s.6 d1;summon stone golem guard solid;ring stone @side s.5 n1;>none"
+],
+[
+"Command Strike",
+"all your summons hit one target",
+"point p:staff;summon hell imp n2;summon stone golem solid;mark red target @a;burst red @a t1 s.8;>down r1.05"
+],
+[
+"Summon Wisp",
+"a floating light that heals you",
+"calm p:staff;summon holy angel guard s.6;orbit holy flame n3;aura heal plus;>none"
+],
+[
+"Swap Places",
+"trade spots with a summon",
+"calm blink p:staff;gate arc @me d1.2;gate arc @a d1.2;clone arc n1;>query*"
+],
+[
+"Summon Drake",
+"a flying helper that breathes fire",
+"raise p:staff;zone hell @side s.6 d1;summon lava drake s1.2;pillar fire t.9 @a s.9 up;>burn r1"
+],
+[
+"Overcharge",
+"summons grow bigger and faster for a while",
+"raise p:staff;summon hell imp n2 s1.5;summon stone golem solid s1.25;aura gold up;>fear*"
+],
+[
+"Soul Link",
+"summons share the damage you take",
+"calm p:staff;summon moon golem guard;chain moon @side;dome moon;>none"
+],
+[
+"Final Gift",
+"a summon explodes and gives you Energy",
+"push p:staff;summon arc golem guard d.7;burst arc @side t.5 s1.3;drain arc n16 t.6;>push* r.55"
+],
+[
+"Summon Colossus",
+"a giant you ride into battle",
+"raise p:staff z1.5;zone arc @me s1.4 star;summon stone giant s2.3 solid d2.3;ring stone n3 t.9 s1.7;crack arc ringed t.9;>down* r1.05"
+]
+],
+"Vanguard": [
+[
+"First Strike",
+"a lunge that hits harder at full Health",
+"dash sword;trail holy;slash holy @a;burst gold @a s.6;>hit r.05"
+],
+[
+"Borrowed Skill",
+"use one starting skill from any basic class",
+"calm;orbit rain book n3;hold arc scroll s1.3;>none"
+],
+[
+"Forward March",
+"push ahead without being stopped",
+"ram;path gold up s1;trail gold;ring gold n1 s.6;>push*"
+],
+[
+"Follow Through",
+"each different skill you use boosts the next",
+"claw sword;slash red t0;slash gold t.25 s1.15;slash holy t.5 s1.35;>hit"
+],
+[
+"Second Lesson",
+"borrow another basic class skill",
+"raise;orbit rain scroll n4 quick;burst arc @me s.6 star;>none"
+],
+[
+"Break the Line",
+"smash through shields and armor",
+"over;slash steel up s1.3;mark steel shield @a body d.35 t-.3;burst steel shield @a s1;crack steel;>push* r.03"
+],
+[
+"Adapt",
+"gain resistance to the last thing that hurt you",
+"guard;coat rain;orbit rain shield n4;ring rain n2 s.6;>none"
+],
+[
+"Blended Blow",
+"joins both borrowed skills into one attack",
+"spin sword;slash fire n2 s1.3 low;slash ice n2 s1.1 low t.13;burst rain @a t.2;>down* r.2"
+],
+[
+"Human Spirit",
+"all your skills are ready again",
+"roar;pillar gold @me up s1.2;orbit rain star n10 quick;ring gold n3;>none"
+],
+[
+"Limit Break",
+"use every skill with no waiting for 15 seconds",
+"spin sword z1.2;aura rain s1.5 star;slash rain n6 s1.5 gap.14;ball fire t.3;ball ice shard t.55;ball zap t.8;burst rain @all t1.1 s1.1 star;>down* r1.1"
+]
+],
+"Banner Knight": [
+[
+"Banner Slam",
+"plant your banner with a shockwave",
+"slam;giant red banner s.62 @front h0 d2.2;ring red @front n3 t.3 s1.2;>push* r.35"
+],
+[
+"Rally",
+"allies near the banner hit harder",
+"raise +ally sword;giant red banner s.6 @side h0 t-.1 d2.2;aura red up @both t.2;>none"
+],
+[
+"Shield Line",
+"block for everyone behind you",
+"guard +ally p:shield;wall steel shield n5 s1.05;ring steel n1 s.7;>push*"
+],
+[
+"Spear Wall",
+"spears rise in front of you",
+"slam;spikes steel spear line ringed @mid n1;wall steel spear n11 s1.1;>push* r.1"
+],
+[
+"Stand Together",
+"share your Defense with allies",
+"calm +ally;dome steel @both;chain steel @ally rope;mark steel shield @both;>none"
+],
+[
+"Bugle Call",
+"heals and speeds up allies",
+"sing +ally;hold gold horn s1.5;drift gold notes n18;aura heal plus @both;path wind up;>none"
+],
+[
+"Hold the Hill",
+"nobody can push you off your spot",
+"guard sword;zone stone @me s1.1 star;coat stone;spikes stone rock ringed @me n10 s.5;>none"
+],
+[
+"Knight’s Challenge",
+"force a boss to fight only you",
+"point sword;mark red sword @a s1.2;cage red spear @a s1.7 ghost;ring red n2;>fear"
+],
+[
+"Flag of Hope",
+"allies near it can’t be beaten for a moment",
+"raise +ally;giant holy banner s.65 @side h0 d2.2 t-.1;dome holy @both;aura gold star @both;>none"
+],
+[
+"The Last Banner",
+"a ghost army charges behind your flag",
+"raise sword z1.3;giant red banner s.8 @me h0 d2.3 t-.1;summon moon soldier n10 rush t.2;ring red n3;>down* r1"
+]
+],
+"Jack-of-Blades": [
+[
+"Quick Draw",
+"a very fast slash with any weapon",
+"swing;slash steel s1.1 t-.1;slash steel s.9 t.05 up;>hit"
+],
+[
+"Weapon Swap",
+"change weapons and strike in one move",
+"swing;orbit steel axe n1 quick d.5 t-.5;orbit steel spear n1 quick d.6 t-.4;slash gold s1.25;burst steel @me s.4 t-.2;>hit"
+],
+[
+"Dirty Trick",
+"throw sand to blind an enemy",
+"cast;cloud sand @a s.8;ball sand dot n9 tight s1;>blind r.3"
+],
+[
+"Ricochet Dagger",
+"bounces between enemies",
+"cast;ball steel dagger s1.2;ball steel dagger @b from t.36 s1;ball steel dagger @c t.55 s1;burst steel @all s.35 t.36;>hit* r.36"
+],
+[
+"Parry and Riposte",
+"block, then counter at once",
+"guard sword;dome steel s.7 d.6 t-.3;slash gold t.45 n2 s1.2;burst gold @a t.5 s.5;>down r.5"
+],
+[
+"Hook Chain",
+"pull yourself or an enemy closer",
+"lob;chain steel pulls;ball steel harpoon;>pull r.35"
+],
+[
+"Axe Toss",
+"a heavy throw that knocks enemies down",
+"lob p:axe;ball steel axe s1.8 lob;burst steel t.36 s.7;>down r.36"
+],
+[
+"Blade Juggle",
+"keep three weapons spinning around you",
+"calm;orbit steel sword n1 s1.2;orbit steel axe n2 s1.2;orbit steel dagger n3 quick low;>none"
+],
+[
+"Lucky Dodge",
+"the next three attacks miss you",
+"hop;hold gold dice toss;clone wind n3 thin;mark gold star @me t.6;>query*"
+],
+[
+"Hundred Blades",
+"every weapon you own flies at your enemies",
+"raise z1.3;orbit steel sword n12 s1.7 d.9 t-.5;ball steel dagger n12 s1.2 t.25 @all;rain steel dagger n30 stick s1.3 t.4;burst steel @all t.6;>down* r.7"
+]
+],
+"Bloodfang": [
+[
+"Rending Claws",
+"fast swipes that cause bleeding",
+"claw;slash red @a n5 gap.1;rain blood drop @a n8 s.5 d.8;>hit"
+],
+[
+"Pounce",
+"leap onto an enemy and pin them",
+"leap;burst sand @a s.5 h.2;slash red @a n2;>down r.05"
+],
+[
+"Blood Scent",
+"run faster toward hurt enemies",
+"sneak;path red paw;drain red wisp n6;mark red drop @a;trail red;>fear"
+],
+[
+"Savage Bite",
+"heals you for part of the damage",
+"dash;jaws red;drain heal plus t.2 n10;aura heal plus t.8;>hit r.12"
+],
+[
+"Frenzied Rush",
+"each hit makes you faster",
+"dash;trail red;slash red @a n8 gap.09;aura wind up t.4;>hit"
+],
+[
+"Open Wounds",
+"all bleeding gets twice as bad",
+"roar;mark blood drop @all s1.3;rain blood drop n24;ring blood n3;>hit* r.3"
+],
+[
+"Red Haze",
+"ignore pain for a few seconds",
+"roar;aura red s1.3;cloud red @me thin s.8;coat red;>none"
+],
+[
+"Bone Crusher",
+"a bite that breaks armor",
+"dash;jaws bone s1.4;burst bone bone @a s.9;burst steel shield @a s.5;>down r.12"
+],
+[
+"No Escape",
+"chain pounces between enemies",
+"leap;slash red @a;slash red @b t.35;slash red @c t.65;clone red n2 @all thin t.3;>down* r.3"
+],
+[
+"Blood Moon",
+"a red moon rises, and every hit heals you",
+"roar z1.3;sky blood disc blood;aura blood s1.3;slash red @all n4 t.5;drain heal plus @all t.9 n6;>hit* r.55"
+]
+],
+"Packlord": [
+[
+"Spirit Wolf",
+"call a ghostly wolf to fight",
+"point;summon moon wolf s1.15;ring moon @side n1 s.4;>hit r1"
+],
+[
+"Pack Attack",
+"you and your wolves strike together",
+"dash;summon moon wolf n4 t-.4;slash steel @a t.1;burst moon t.6 s.8;>down* r.6"
+],
+[
+"Howl",
+"raises damage for you and your allies",
+"roar +ally;ring moon tall go n4;ring moon n3;aura red up @both;drift moon note n1;>fear*"
+],
+[
+"Second Wolf",
+"a tougher wolf joins the pack",
+"raise;summon moon wolf guard;summon steel wolf guard @ally s1.4;ring moon n2;>none"
+],
+[
+"Circle the Prey",
+"wolves surround and trap a target",
+"point;summon moon wolf n6 guard @a;zone moon @a s1.1;>fear"
+],
+[
+"Guard the Den",
+"wolves protect a chosen ally",
+"point +ally;summon moon wolf n3 guard @ally s.85;dome moon @ally;>push*"
+],
+[
+"Shared Strength",
+"each wolf raises your Defense",
+"raise;summon moon wolf n4 guard s.8;armor steel shield n6;chain moon @side rope;>none"
+],
+[
+"White Wolf",
+"an elder wolf that heals the pack",
+"pray +ally;summon holy wolf guard s1.6;aura heal plus @both;ring holy @side;>none"
+],
+[
+"Pack Never Dies",
+"fallen wolves return at once",
+"raise;pillar moon @side up;pillar moon @ally up t.1;summon moon wolf n4 t.3;>hit* r1.3"
+],
+[
+"Great Pack",
+"twenty spirit wolves run through the battlefield",
+"roar z1.4;sky dark moon moon;summon moon wolf n20 rush d2.3;ring moon n4 s1.6;>down* r.85"
+]
+],
+"Night Stalker": [
+[
+"Throat Slash",
+"big damage if you weren’t seen",
+"swing blink p:dagger;slash blood @a t.35 s1.1;cloud ink @me d.8 s.6;>fallen r.4"
+],
+[
+"Prowl",
+"move silently and nearly unseen",
+"sneak hide;path dark paw;cloud dark @me thin s.7;>none"
+],
+[
+"Track",
+"see footprints and hidden enemies",
+"sneak;path echo foot;mark echo eye @all;ring echo n2 s1.5;>none"
+],
+[
+"Leg Bite",
+"slows and stops an enemy fleeing",
+"dash;jaws dark h.4 s.8;wrap dark @a n1 t.1;>slow r.12"
+],
+[
+"Moon Shadow",
+"invisible for longer at night",
+"calm hide;hold moon moon s1.2;dome dark s.9;cloud moon @me thin;>query*"
+],
+[
+"Silent Kill",
+"nobody notices when your target falls",
+"swing blink p:dagger;slash ink @a t.3;cloud ink @a t.4 s.8;mark ink skull @a t.5;>gone r.6"
+],
+[
+"Ambush Leap",
+"jump from high up for heavy damage",
+"leap;trail dark;slash dark @a n2 s1.2;burst dark s.9;>down r.05"
+],
+[
+"Chilling Growl",
+"enemies freeze in fear",
+"roar;ring ice n3 s1.4;cloud ice @all thin;mark ice bang @all;>freeze*"
+],
+[
+"Lone Hunter",
+"stronger when no allies are close",
+"roar;clone dark s1.45 thin;aura dark s1.2;pillar moon @me s.9;>none"
+],
+[
+"Endless Night",
+"it goes dark, and only you can see",
+"sneak z1.2;sky dark;cloud ink @all s1.6 d2.4;hold echo eye d2.2;slash dark @all n3 t.7;>down* r.8"
+]
+],
+"Foxfire Mage": [
+[
+"Foxfire Burst",
+"a blue flame that pops on impact",
+"cast;ball fox s1.15;burst fox t.36 s1;>burn r.38"
+],
+[
+"Will-o’-Wisps",
+"three small flames chase enemies",
+"calm;swarm fox flame n3 @all s1.7;>burn* r.75"
+],
+[
+"Flicker",
+"vanish in flame and reappear nearby",
+"stand blink;aura fox d.8 t-.4 s1.2;pillar fox @far s.8 up d.7;>query*"
+],
+[
+"Lantern Trap",
+"a floating lantern that explodes",
+"calm;giant fox lantern @a s.42 h1.1 d1 t-.1;zone fox @a s.6;burst fox t.95 s1.25;>down r1"
+],
+[
+"Blue Blaze",
+"fire that water can’t put out",
+"push;ball fox n3;pillar fox s1.3 d1.8 up t.3;rain water drop @a n16 s.7 t.6;>burn r.4"
+],
+[
+"Fire Ribbon",
+"a long, curling stream of flame",
+"dance;whip fox s1.5 flat ribbon d1.7;>burn r.35"
+],
+[
+"Ghost Heat",
+"burning enemies heal you",
+"pray;aura fox @all;drain fox flame @all n14;aura heal plus t.8;>burn*"
+],
+[
+"Flame Dance",
+"each cast makes the next one bigger",
+"dance;ball fox s.7;ball fox s1.2 t.45;ball fox s1.9 t.95;burst fox t.36 s.5;burst fox t.81 s.9;burst fox t1.31 s1.5;>burn r.4"
+],
+[
+"Spirit Bonfire",
+"a huge fire that boosts your spells",
+"raise;spikes fox flame @mid s2.2 n7 d2;aura fox;ring fox @mid n3;>fear*"
+],
+[
+"Festival of Flames",
+"the sky fills with foxfire fireworks",
+"raise z1.45;sky dark stars;burst fox @far h3.3 s1.5 star;burst pink @side h3 s1.3 star t.35;burst gold @ally h3.4 s1.4 star t.65;burst fox @a h3.7 s1.7 star t1;rain fox flame n22 t.4 s.9;>burn* r.8"
+]
+],
+"Shrine Guardian": [
+[
+"Paper Seal",
+"a charm that holds an enemy in place",
+"cast;ball holy paper s1.2;mark holy paper @a body s1.3 t.36 d1.4;zone red @a t.36 s.6;>bind r.36"
+],
+[
+"Torii Gate",
+"a gate that blocks attacks",
+"raise;giant red torii @front s.62 h0 d2.1;wall holy t.35 s.8;>push* r.4"
+],
+[
+"Bell of Calm",
+"a ring that heals and slows enemies",
+"pray +ally;hold gold bell s1.8;ring gold tall n3;aura heal plus @both;ring gold n3 s1.5;>slow*"
+],
+[
+"Fox Statue",
+"a stone fox guards an area",
+"slam;summon stone fox guard solid s1.35;zone red @side s.7 star;>none"
+],
+[
+"Blessed Rope",
+"ties allies together so they share healing",
+"raise +ally;chain holy paper @ally rope d2;aura heal plus @both;>none"
+],
+[
+"Cleansing Rite",
+"removes every bad effect",
+"pray +ally;pillar water @both up s.9;swarm holy paper @up n6 d.1;aura holy petal @both;drift ink dot n10;>none"
+],
+[
+"Guardian Mask",
+"wear a mask that raises Defense",
+"calm;hold red mask s1.7 wear d2.2;coat gold;aura red;>none"
+],
+[
+"Thousand Charms",
+"paper seals fly in every direction",
+"spin;ball holy paper n12 round s1;swarm holy paper n14;mark holy paper @all body t.8;>bind* r.8"
+],
+[
+"Sacred Path",
+"a line of gates that speeds and heals allies",
+"raise +ally;path red torii s1 d2.2;aura heal plus @both;path gold;>none"
+],
+[
+"Great Shrine",
+"a spirit shrine appears and protects everyone inside",
+"pray +ally z1.45;giant red torii @me s1.15 h0 d2.3 t-.2;dome holy s2;zone holy @me s1.6 star;orbit holy lantern n6 s1.6;aura heal petal @both;>push*"
+]
+],
+"Ninetails": [
+[
+"Foxfire Bolt",
+"a fast blue fireball",
+"cast;ball fox s1 quick;burst fox t.36 s.7;>hit r.36"
+],
+[
+"Tail Sweep",
+"spin and knock enemies back",
+"spin;slash fox low s1.2 n2;ring fox s1.2;>push*"
+],
+[
+"Foxfire Dash",
+"rush forward as blue flame",
+"dash;trail fox s1.3;coat fox;burst fox t.03 s.8;>burn r.05"
+],
+[
+"Charm",
+"an enemy fights for you briefly",
+"calm;drift pink heart n16;mark pink heart @a s1.3;aura pink @a petal;>charm"
+],
+[
+"Spirit Flames",
+"flames circle and guard you",
+"calm;orbit fox flame n8 s1.1;dome fox thin s.8;>none"
+],
+[
+"Mirror Fox",
+"a decoy that explodes",
+"stand;clone pink n1;mark arc query @a d.7;burst fox @side t1.1 s1.3;>push r1.15"
+],
+[
+"Soul Sip",
+"steals Health",
+"push;drain teal flame n14;aura heal heart t.7;>slow"
+],
+[
+"Foxfire Storm",
+"blue fire over a wide area",
+"raise z1.15;sky dark;rain fox flame n34 s1.1;twister fox @far s1.7;>burn* r.3"
+],
+[
+"Moonlit Veil",
+"nothing can touch you briefly",
+"calm ghost;dome moon full;aura moon petal;hold moon moon beh s1.2;>query*"
+],
+[
+"Nine-Tailed Spirit",
+"your spirit fox form becomes giant, with all nine tails",
+"roar foxform z1.55 grow1.75;sky dark moon moon;aura fox s2;orbit fox flame n9 s2.2;ring fox n4 s2;burst fox @all t.5 s1.2;>down* r.5"
+]
+],
+"Chosen Hero": [
+[
+"Holy Slash",
+"a sword swing that sends out a wave of light",
+"swing;edge holy s1.05;slash holy s1.2;wave holy t.08 s1.2;>hit* r.5"
+],
+[
+"Radiant Guard",
+"block, then release the stored damage",
+"guard sword;dome holy s.9 d1.2;burst holy @me t1 s1.6;wave holy n1 t1 s1.5;>push* r1.2"
+],
+[
+"Hero’s Leap",
+"jump to an enemy and strike",
+"leap;trail holy;burst holy t.05 s1;crack holy @far ringed s.7;>down* r.06"
+],
+[
+"Sunburst",
+"blinds everyone around you",
+"raise sword;burst gold @me h2 s1.9;hold gold sun s1.6 d1.2;ring holy n3 s1.4;>blind*"
+],
+[
+"Oath of Courage",
+"allies can’t be scared or slowed",
+"raise +ally sword;aura gold @both;mark gold shield @both;ring gold n2;drift gold star n14;>none"
+],
+[
+"Blade of Dawn",
+"your sword grows long and glows",
+"over;edge holy s2.2 d2.4;slash holy s1.7 t.02 up;aura holy;>hit*"
+],
+[
+"Healing Light",
+"each hit restores Health",
+"swing;slash heal s1.1;drain heal plus n12 t.15;aura heal plus t.7;>hit"
+],
+[
+"Judgment",
+"a giant sword of light falls from the sky",
+"raise sword z1.35;zone holy @a s1.4 star d2.2 t-.3;giant holy sword s1.55 t.1 d2;burst holy t.45 s1.8;pillar holy t.4 s1.6;>down* r.45"
+],
+[
+"Never Give Up",
+"come back once with half Health",
+"rest;pillar holy @me s1.3 up d1.4;hold gold bigwing beh s1.2 t.3;aura gold heart t.2;>none"
+],
+[
+"Dawnbreaker",
+"become pure light, and every swing hits the whole field",
+"spin z1.35;sky holy sun;coat holy;edge holy s2.6;slash holy n6 s2.4 low gap.2;wave holy n3 s1.8 t.3;>down* r.6"
+]
+],
+"Demon King": [
+[
+"Hellblade",
+"a heavy swing that leaves fire behind",
+"over;edge hell s1.15;slash hell s1.2;spikes fire line flame n10 d1.9;>burn*"
+],
+[
+"Call Legion",
+"three demon soldiers join you",
+"point sword;gate hell @side s.6 flat;summon hell demon n3;>hit* r1.05"
+],
+[
+"Dread Aura",
+"nearby enemies hit weaker",
+"roar;aura dark s1.4;ring dark n4 s1.5;cloud dark @all thin;mark dark down @all t.4;>fear*"
+],
+[
+"Royal Order",
+"your army charges where you point",
+"point sword;summon hell demon n4 rush;mark red target @a;path red;>down* r.8"
+],
+[
+"Chains of Ruin",
+"drag enemies to your feet",
+"push;chain hell @all pulls;ring hell @me s.5;>pull* r.35"
+],
+[
+"Demon Armor",
+"spiked armor that hurts attackers",
+"guard;armor hell spike n20;coat dark;aura hell s.8;>none"
+],
+[
+"Raise the Banner",
+"your army gets stronger near it",
+"slam;giant hell banner s.62 @side h0 d2.2;ring hell @side n3 s1 t.3;summon hell demon n2 guard t.1;>none"
+],
+[
+"Hell Gate",
+"a portal that keeps sending demons",
+"raise;gate hell @far s1.15;summon hell imp n5 rush t.3;cloud hell thin @a;>fear*"
+],
+[
+"Tyrant’s Wings",
+"fly and rain fire",
+"fly;hold hell batwing beh s1.5 d2.2;rain fire flame n28 s1.2;>burn* r.4"
+],
+[
+"Throne of Ruin",
+"take your true demon form and call your full army",
+"roar z1.7 grow1.35;sky hell;clone hell s2;hold hell batwing beh s2 d2.2;summon hell demon n6 rush t.4;crack lava ringed s1.6;>down* r1.1"
+]
+],
+"Archsage": [
+[
+"Element Orb",
+"fires fire, ice or lightning, changing each cast",
+"cast p:staff;ball fire t0 s.9;ball ice shard t.45 s1.2;ball zap t.9 s.9;burst fire t.36 s.6;burst ice t.81 s.6 shard;burst zap t1.26 s.7;>hit r.38"
+],
+[
+"Fusion",
+"mix your last two elements into a new blast",
+"push p:staff;orbit fire n1 quick d.7 t-.5;orbit ice n1 quick d.7 t-.3;ball arc s1.6;burst rain t.36 s1.4 star;>push* r.38"
+],
+[
+"Phase Step",
+"slip through walls and attacks",
+"stand ghost p:staff;clone arc n2 thin;ring arc tall go n3;>query*"
+],
+[
+"Steam Cloud",
+"fire and ice make a burning fog",
+"push p:staff;ball fire t-.1 s.8;ball ice t0 s.8;cloud water @all s1.1;aura fire @a t.5;>burn* r.4"
+],
+[
+"Arcane Library",
+"three floating books cast for you",
+"calm p:staff;orbit arc openbook n3 s1.1 d2.3;ball arc star n3 t.5 @all;burst arc @all t.88 s.4;>hit* r.9"
+],
+[
+"Storm Glass",
+"ice shards that carry lightning",
+"cast p:staff;ball ice shard n5 s1;zap zap n3 t.36;burst ice @all shard t.36 s.6;>ice* r.4"
+],
+[
+"Rewrite",
+"turn an enemy’s spell into yours",
+"push p:staff;ball hell orb s1 @me d.4 t-.4;hold arc scroll s1.4;ball arc t.6 s1.2;burst arc t.96;>hit r1"
+],
+[
+"Time Lock",
+"freeze one enemy in time",
+"point p:staff;mark gold clock @a s1.8 body d2.2;dome gold @a s.95;zone gold @a s.7;>freeze d2"
+],
+[
+"Perfect Formula",
+"spells cost nothing for a few seconds",
+"raise p:staff;aura arc s1.3;orbit rain gem n7;zone arc @me star;>none"
+],
+[
+"Big Bang",
+"all the elements combine into one enormous explosion",
+"raise p:staff z1.45;sky arc;orbit rain orb n7 s1.5 quick d1 t-.3;ball rain s2.2 slow t.3;burst rain t1.1 s3 star;burst fire t1.2 s2;ring arc @a n4 s1.8 t1.1;>down* r1.12"
+]
+],
+"Saint": [
+[
+"Gentle Touch",
+"a strong heal on one ally",
+"pray +ally;aura heal plus @ally s1.2;pillar heal @ally s.8 up;hold heal palm s.9;>none"
+],
+[
+"Halo Strike",
+"throw a ring of light that returns",
+"cast;ball gold halo ret s1.3;burst holy t.36 s.5;>hit r.36"
+],
+[
+"Sanctuary",
+"a dome no enemy can enter",
+"pray +ally;dome holy @mid s1.0 d.1;dome holy s2 d2.3;zone holy @me s1.4;>push*"
+],
+[
+"Bring Back",
+"return a fallen ally to life",
+"pray +fallen;pillar holy @ally s1.2 up d1.7;rain holy feather @ally n10 s.7;hold gold bigwing beh;>none"
+],
+[
+"Tears of Grace",
+"healing rain over a wide area",
+"raise +ally;rain water drop n40 s1.2 d2;cloud holy @me h2 thin d.1;aura heal plus @both;drift heal drop n1;>none"
+],
+[
+"Share the Pain",
+"take damage meant for an ally",
+"pray +ally;drain red heart @ally n10;chain pink @ally rope;coat blood;>none"
+],
+[
+"Calm Heart",
+"enemies stop fighting for a moment",
+"calm;drift pink heart n24;ring pink n3 s1.5;mark pink heart @all t.4;>calm*"
+],
+[
+"Wrath of the Kind",
+"all the healing you’ve done becomes damage",
+"push;drain heal plus @ally n16 t-.5 d1;aura heal t-.4 d.8;beam holy s2.4 t.2;burst holy @all t.35 s1.1;>push* r.35"
+],
+[
+"Angel’s Choir",
+"spirits heal everyone nonstop",
+"pray +ally z1.1;summon holy angel n4 guard s.8;drift gold note n16;aura heal plus @both;>none"
+],
+[
+"Second Life",
+"revive every fallen ally at full Health, stronger than before",
+"raise +fallen z1.3;sky holy sun;pillar holy @both s1.6 d2;hold gold bigwing beh s1.7;aura gold star @ally t.7;ring holy n4 s1.6;>none"
+]
+],
+"Shadow Monarch": [
+[
+"Shadow Lance",
+"a spear of darkness that pierces",
+"cast;ball dark lance s1.5 thru;burst dark t.36 s.6;trail dark;>hit r.36"
+],
+[
+"Raise Shadow",
+"a defeated enemy fights for you",
+"raise;pool ink @a;summon dark shade guard @a n1 t.3 d1.9;aura dark @a;>fallen"
+],
+[
+"Sink",
+"slip into the ground as a shadow and move",
+"sneak sink;pool ink @me;path ink d2;pool ink @front t.4;>query*"
+],
+[
+"Grasping Hands",
+"shadows hold enemies still",
+"push;pool ink @all d2;spikes dark hand t.1 s1.05 d1.8 ghost;>bind* r.2"
+],
+[
+"Shadow Swap",
+"trade places with one of your shadows",
+"calm blink;pool ink @me;pool ink @a;summon dark shade guard t.1;>query*"
+],
+[
+"Night Knights",
+"two armored shadows guard you",
+"raise;summon dark knight n2 guard s1.12 d2.3;pool ink @side s.8;aura dark;>none"
+],
+[
+"Life Tax",
+"your shadows’ hits heal you",
+"point;summon dark shade n2;drain blood n14 t1;aura heal plus t1.1;>hit* r1.05"
+],
+[
+"Eclipse",
+"the area goes dark, and your shadows get stronger",
+"raise z1.2;sky dark disc ink;cloud dark @all thin s1.2;aura dark s1.4;summon dark shade n2 guard s1.2;>fear*"
+],
+[
+"Deathless Pact",
+"a shadow dies in your place",
+"rest;summon dark shade guard d1.1;burst dark @side t.8 s.9;drain dark @ally t.8;aura arc t1;>none"
+],
+[
+"Army of the Dead",
+"every enemy you beat in this fight rises at once",
+"raise z1.45;sky dark moon moon;pool ink @all s1.6 d2.3;summon dark shade n9 rush t.3;summon dark knight n4 guard;>down* r1.05"
+]
+],
+"Beast Sovereign": [
+[
+"Wolf’s Claw",
+"quick claw swipes that cause bleeding",
+"claw;slash red @a n3 gap.14;clone moon wolf d.1;summon moon wolf d.8 t-.4;>hit r.05"
+],
+[
+"Stag’s Charge",
+"crash through a line of enemies",
+"ram;summon leaf deer rush s1.3 t-.3;hold leaf antler wear;burst leaf @a s.8;>down* r.1"
+],
+[
+"Hawk’s Wings",
+"leap high and glide",
+"fly;hold wind feather d.1;hold gold bigwing beh s1.5 d2.2;twister wind @me flat;>none"
+],
+[
+"Bear’s Hide",
+"thick fur that softens every hit",
+"guard;summon honey bear guard s1.15;coat honey;dome honey thin;>none"
+],
+[
+"Shark’s Frenzy",
+"attack faster as enemies bleed",
+"claw;jaws water;slash blood @all n5 gap.1;aura blood s1.1;>hit*"
+],
+[
+"Fox’s Nose",
+"find hidden enemies and stun them",
+"sneak;ring pink tall go n3;hold gold fox d.1;summon fire fox guard;mark gold star @all turn t.5;>stun* r.5"
+],
+[
+"Cat’s Grace",
+"dodge every attack for a few seconds",
+"hop;clone moon n2 thin;summon moon cat guard;path moon paw;>query*"
+],
+[
+"Great Hunt",
+"call a wolf, a bear and a hawk",
+"raise z1.1;summon moon wolf;summon honey bear s1.1 t.05;summon gold hawk n1 t.15 s1.2;>down* r1.05"
+],
+[
+"Deer’s Stride",
+"each hit speeds up the next",
+"dash;trail leaf;summon leaf deer rush;slash leaf @a n4 gap.12;aura wind up t.4;>hit r.1"
+],
+[
+"King of Beasts",
+"become a giant beast with every folk’s power",
+"roar z1.75;coat gold;summon gold beast s2.3 t.1 d2.3;hold gold bigwing beh s2;hold leaf antler wear s2;ring gold n4 s1.8 t1;crack gold ringed s1.7 t1;>down* r1.05"
+]
+],
+"Frost Warden": [
+[
+"Frost Bolt",
+"throw ice that slows enemies",
+"cast p:staff;ball ice crystal s1.5;burst ice snow @a t.8 s.8;aura ice @a snow t.9 s.8;>slow r.8"
+],
+[
+"Ice Wall",
+"a wall that blocks enemies and attacks",
+"raise p:staff;wall ice s1.15;wall ice slab @front n7 s.8;cloud ice @front s.7 thin;>push* r.9"
+],
+[
+"Frost Shield",
+"ice armor that chills anyone who hits you",
+"guard p:staff;armor ice scale n30 s1.1;coat ice thin;aura ice snow;ring ice snow t.9;>slow* r1"
+],
+[
+"Thin Ice",
+"slippery ground that makes enemies fall",
+"slam p:staff;pool ice @a s1.7;pool ice @b t.15 s1.2;pool ice @c t.25 s1.2;ring ice n2 s1.3 t.2;aura ice snow @a t.5 s1.2;>down* r.7"
+],
+[
+"Snow Guardian",
+"a big snow creature that protects you",
+"raise p:staff;summon ice yeti guard solid s1.4;ring ice @side s.8 n2 snow;cloud ice @side s.8 d1.1 thin;>query*"
+],
+[
+"Cold Snap",
+"freeze everyone close to you",
+"spin p:staff;ring ice n3 s1.2 snow;spikes ice wide n22 s.7 t.1;aura ice snow s1.3;>ice* r.3"
+],
+[
+"Snowed In",
+"an igloo that keeps you and your friends safe",
+"raise p:staff +ally;igloo ice;rain ice snow @ally n14 s.7;>query*"
+],
+[
+"Whiteout",
+"a blizzard nobody can see you in",
+"sing p:staff hide;cloud moon @all thin s1 snow;cloud ice @me thin s1.2 snow n26;swarm ice snow n40 s1.3;rain ice snow n70 d2.3;path wind d2;>blind* r.6"
+],
+[
+"Please Leave",
+"a huge, polite push that sends everyone flying",
+"push p:staff;wall ice palm n1 go s2.2;tide ice snow s1.4 t.4;wave ice n3 s1.8 t.6;ring wind n3 s1.6 t.6;>toss* r.75"
+],
+[
+"The Long Winter",
+"the whole battlefield freezes over",
+"raise z1.45 p:staff;sky ice snow s1;pool ice @mid s3.1 d2.4;pool moon @a s2.2 t.3 d2.1;spikes ice wide n30 s1.4 t.6 d1.9;rain ice snow n50 d2.3 s.8;giant ice crystal @a s1.3 h.1 t.5;ring ice n4 s2 t.6;>ice* r.75"
+]
+],
+"Spellblade": [
+[
+"Rune Slash",
+"a sword cut wrapped in magic",
+"swing;slash arc s1.2;zone arc @front s.5 star;>hit"
+],
+[
+"Charge Blade",
+"put fire, frost or lightning on your sword",
+"raise sword;edge fire t-.2 d.8;edge ice t.5 d.8;edge zap t1.2 d.8;ring arc n2 s.6;>none"
+],
+[
+"Warp Cut",
+"teleport through an enemy, slicing them",
+"swing blink;slash arc @a n2 t.1;burst arc @me s.5;clone arc go thin d1;>hit r.2"
+],
+[
+"Flying Crescent",
+"a wave of magic from your blade",
+"swing;wave arc s1.3;slash arc;>hit* r.45"
+],
+[
+"Spell Parry",
+"cut a spell in half and absorb it",
+"guard sword;ball hell t-.55 @me d.4;slash holy t.05 s1;drain arc star n10 @front;>none"
+],
+[
+"Dancing Swords",
+"two magic blades fight beside you",
+"point sword;summon arc blade d.1;orbit arc sword n2 s1.4;slash arc @a n2 t.4;>hit r.45"
+],
+[
+"Mana Edge",
+"hits give back Energy",
+"swing;edge arc;slash arc;drain arc orb n12 t.15;aura water t.7;>hit"
+],
+[
+"Blade Garden",
+"swords grow out of the ground",
+"slam sword;spikes arc blade wide n18 s1;ring arc s1.4;>up* r.15"
+],
+[
+"Arcane Duel",
+"trap one enemy in a ring with you",
+"point sword;zone arc @mid s1.9 star d2.3;cage arc blade @mid s3 ghost;>fear"
+],
+[
+"Worldtree Blade",
+"your sword becomes a towering blade of living light",
+"over z1.4;spikes leaf flower ringed @me s.6;edge leaf s4.6 d2.4;aura holy leaf s1.4;slash leaf s2.6 up;burst holy @all leaf t.1 s1.3;>down* r.1"
+]
+],
+"Moon Priest": [
+[
+"Moonbeam",
+"heals allies and hurts enemies it touches",
+"raise +ally;pillar moon @a s1.1 d1.6;pillar moon @ally s1.1 d1.6;aura heal plus @ally;>hit"
+],
+[
+"Silver Veil",
+"a soft shield that heals when it breaks",
+"pray +ally;dome moon @both;burst moon @ally t1.4 s.7 star;aura heal plus @ally t1.4;>none"
+],
+[
+"Lull",
+"puts an enemy to sleep",
+"sing;mark moon zed @a s1.2;drift moon star n14;cloud moon @a thin;>sleep"
+],
+[
+"Tide of Night",
+"pushes enemies away",
+"push;tide moon s1.1 star;ring dark n2;>push* r.6"
+],
+[
+"New Moon",
+"hides your whole group in darkness",
+"raise +ally hide;sky dark;dome dark @both s1.1;hold ink disc d1.6;>query*"
+],
+[
+"Moonwell",
+"a pool that refills Health and Energy",
+"pray +ally;pool moon @mid s1.4;pillar moon @mid s.8 up d1.6;aura moon @both t.4;>none"
+],
+[
+"Crescent Chains",
+"beams that tie up enemies",
+"cast;ball moon moon n3 @all;wrap moon moon @all t.35;>bind* r.36"
+],
+[
+"Dream Walk",
+"leave your body and heal safely as a spirit",
+"pray +ally ghost;clone moon n1 go s1;aura heal plus @ally t.9;chain moon @ally rope d2;>none"
+],
+[
+"Lunar Rebirth",
+"an ally who falls gets back up",
+"pray +fallen;pillar moon @ally d1.8;giant moon moon @ally s.5 h2.6 ghost;rain moon star @ally n12 s.6;>none"
+],
+[
+"Full Moon",
+"night falls, and allies heal while enemies weaken",
+"raise +ally z1.3;sky dark disc moon;pillar moon @both d2;aura heal star @both;ring moon n4 s1.7;>slow*"
+]
+],
+"Starshot Archer": [
+[
+"Star Arrow",
+"a glowing shot that never drops",
+"bow;ball holy star s1;ball holy arrow s1.2;burst holy star t.36 s.6;>hit r.36"
+],
+[
+"Twin Comets",
+"two arrows that curve to the target",
+"bow;ball ice arrow n2 curve s1.3;ball gold star n2 curve s.8;burst moon t.36 star s.7;>hit r.36"
+],
+[
+"Leaf Step",
+"a light hop backward that leaves no trail",
+"hop back p:bow;drift leaf leaf round n20;trail leaf;ring wind n2 s.6;>none"
+],
+[
+"Constellation",
+"marked enemies are linked and share damage",
+"point p:bow;mark moon star @all turn;chain moon star @all rope;zap moon n3 t.4 d1.4;>hit* r.8"
+],
+[
+"Pinning Light",
+"nails an enemy to the ground",
+"bow;ball holy lance s1.2;giant holy lance h.9 s.01;cage holy spear @a t.35 s.7;zone holy @a t.36 s.6;>bind r.36"
+],
+[
+"Skyfall Shot",
+"fire up, and it lands on their heads",
+"bow;ball moon arrow sky s1.4;burst moon t.75 star;crack moon ringed @a t.75 s.6;>down r.75"
+],
+[
+"Ancient Sight",
+"time slows while you aim",
+"bow;hold gold clock s1.3;mark gold target @a;ball gold arrow slow s1.2 t.3;sky dark;>hit r1.1"
+],
+[
+"Falling Stars",
+"a shower of small explosions",
+"bow;ball gold star sky n3;rain gold star n26 t.3;burst gold @all t1 s.6 star;>hit* r.6"
+],
+[
+"Night Sky Cloak",
+"invisible while you stand still",
+"rest p:bow hide;dome dark s.9 star;aura moon star;>query*"
+],
+[
+"Supernova Arrow",
+"one shot that explodes like a star",
+"bow z1.45;aura gold star s1.5 t-.6 d.9;ball holy star s2.6 slow;sky dark stars;burst holy t.8 s2.8 star;burst arc t.95 s2.1;ring gold @a n4 s1.8 t.8;>down* r.82"
+]
+],
+"Forge Berserker": [
+[
+"Hammer Drop",
+"a heavy overhead smash",
+"over p:hammer;crack fire ringed @front s.6;burst lava @front h.3 s.8;ring sand @front;>hit"
+],
+[
+"Heat Up",
+"each hit makes your weapon hotter",
+"claw p:hammer;aura fire s.7;aura lava t.4 s1.1;aura holy t.9 s1.3 d1.2;slash fire @a n3 gap.14;>hit"
+],
+[
+"Molten Spit",
+"spray hot metal in front of you",
+"cast;ball lava drop n7 s1.1 lob;pool lava @all t.36 s.8 orb;>burn* r.38"
+],
+[
+"Anvil Toss",
+"throw an anvil that stuns",
+"lob;ball steel anvil lob s1.8;burst sand t.36 s.8;mark gold star @a t.5 turn;>stun r.36"
+],
+[
+"Burning Beard",
+"set yourself alight to burn attackers",
+"roar;aura fire s1.5;hold fire flame s1.3 wear;ring fire n2 s.8;>fear*"
+],
+[
+"Bellows Breath",
+"a gust that spreads all fires",
+"roar;twister wind @mid s1;ball wind n5 s1.2;wall fire @a t.35 s1.2;>burn* r.4"
+],
+[
+"Tempered",
+"the lower your Health, the higher your Defense",
+"guard;coat red;aura red t.2;coat steel t.9 d1.3;armor steel t.8 d1.4;>none"
+],
+[
+"Slag Wave",
+"a river of melted rock",
+"slam p:hammer;tide lava s1.2;crack lava;>burn* r.6"
+],
+[
+"White Hot",
+"every hit ignores armor",
+"over p:hammer;aura holy s.9;slash holy s1.3;burst holy @a s1;burst steel shield @a s.6;>down r.03"
+],
+[
+"Heart of the Forge",
+"become living lava and melt all you touch",
+"roar z1.25 grow1.15;sky hell;coat lava;aura lava s1.6;crack lava ringed s1.5;pool lava @me s2 d2.2;>burn*"
+]
+],
+"Runesmith": [
+[
+"Rune of Force",
+"carve a rune that bursts when stepped on",
+"slam;zone gold @a s.8;burst gold t.8 s1.1;>up r.82"
+],
+[
+"Ward Stone",
+"a stone that shields those near it",
+"slam +ally;giant echo slab s.55 @front h0;zone echo @front s.6;dome echo @both t.35;>none"
+],
+[
+"Engrave",
+"add fire, ice or stone to your weapon",
+"raise p:hammer;orbit rain gem n3;hold fire flame t-.1 d.7;hold ice crystal t.5 d.7;hold stone rock t1.1 d.8;>none"
+],
+[
+"Rune Hammer",
+"hits stamp enemies with weakness",
+"over p:hammer;burst gold @a s.7;mark gold down @a body t.05 s1.2;ring gold @a s.5;>slow"
+],
+[
+"Mountain’s Mark",
+"allies get a stone skin",
+"slam +ally;coat stone;armor stone rock @both n10;zone gold @both s.6;>none"
+],
+[
+"Rune Bridge",
+"make a platform out of glowing stone",
+"push;path gold slab d.1;path gold s2;spikes gold slab line n1 d.1;zone gold @mid s.6;>none"
+],
+[
+"Echo Rune",
+"repeats the last rune you placed",
+"raise;zone gold @a s.8 d1;zone echo @a t.6 s.8;clone gold n1 thin;burst echo t1.3 s1;>up r1.3"
+],
+[
+"Rune Golem",
+"a carved stone helper",
+"slam p:hammer;zone gold @side s.6 d1.2;summon stone golem solid;ring gold @side s.6;>down r1.05"
+],
+[
+"Unmaking Rune",
+"destroys an enemy’s weapon or shield",
+"push;zone red @a s.9 star;mark steel shield @a body d.55;burst steel shield @a t.5 s1.1;burst red @a t.5 s.7;>stun r.5"
+],
+[
+"Master Rune",
+"carve a giant rune that empowers everything inside it",
+"slam z1.3 +ally;zone gold @mid s2.6 star d2.3;pillar gold @both up d2;aura gold up @both;ring gold @mid n4 s1.6;orbit gold gem n8 s1.5;>fear*"
+]
+],
+"Bombardier": [
+[
+"Hand Bomb",
+"a simple, strong explosive",
+"lob;ball fire bomb lob s1.1;burst fire t.36 s1.2;>down* r.38"
+],
+[
+"Blast Jump",
+"launch yourself with an explosion",
+"hop;burst fire @me h.2 s1;cloud smoke @me s.7 d1;ring sand;>push*"
+],
+[
+"Sticky Charge",
+"a bomb that clings to enemies",
+"cast;ball fire bomb s.9;mark red bomb @a body s.9 t.36 d.7;burst fire t1.05 s1.2;>down r1.07"
+],
+[
+"Smoke Barrel",
+"hides you and makes enemies cough",
+"lob hide;giant fire barrel @front s.35 h0 d1 t-.2;cloud smoke @mid s1.8;>poison*"
+],
+[
+"Boom Turret",
+"a small cannon that fires by itself",
+"slam;giant fire cannon @side s.6 h0 d2.3;ball fire bomb n3 t.6 s.8;burst fire @all t1 s.6;>hit* r1"
+],
+[
+"Scatter Mines",
+"drop six mines around you",
+"spin;spikes red mine ringed @me n6 s1 d1.2;burst fire @all t1 s.7;crack fire ringed;>up* r1"
+],
+[
+"Fire Oil",
+"slippery, and burns when lit",
+"lob;ball honey flask lob s1;pool honey @all t.36 s1;spikes fire flame wide t.8 s.7 n14 d1.2;>burn* r.9"
+],
+[
+"Rocket Ride",
+"ride a rocket into your enemies",
+"ram;trail fire;hold red rocket s1.7;burst fire t.08 s1.4;>push* r.08"
+],
+[
+"Chain Reaction",
+"each explosion triggers another",
+"raise;burst fire @a s.8;burst fire @b t.3 s.9;burst fire @c t.6 s1;burst lava @far t.95 s1.6;>down* r.3"
+],
+[
+"The Big One",
+"a bomb the size of a house",
+"lob z1.65;giant fire bomb s1.7 boom d.6;burst fire t.32 s3;burst lava t.5 s2.4;ring fire @a n4 s2 t.32;cloud smoke @all t.6 s1.4;>down* r.33"
+]
+],
+"Antler Lancer": [
+[
+"Antler Thrust",
+"a piercing charge",
+"ram;trail leaf;hold leaf antler wear s1.1;ball leaf lance s1.3 t-.1;burst leaf @a s.6;>push r.1"
+],
+[
+"Bounding Leap",
+"jump high and land with a kick",
+"leap;ring leaf @far s.9;burst leaf leaf @a s.6;>down r.05"
+],
+[
+"Spirit Lance",
+"throw a lance of green light",
+"cast;ball leaf lance s1.7;burst green t.36 leaf s.8;>hit r.36"
+],
+[
+"Hoofbeat",
+"stomp to shake enemies off their feet",
+"slam;ring sand n3 s1.4 rock;crack leaf ringed @front s.8;>up*"
+],
+[
+"Running Start",
+"the farther you run, the harder you hit",
+"ram;path leaf up;trail wind s1.5;aura leaf up;burst gold @a s1.1;>down* r.08"
+],
+[
+"Antler Lock",
+"catch an enemy’s weapon and throw them",
+"ram;hold leaf antler wear s1.3;orbit steel sword d.1;ball steel sword sky @b s1 t.3;burst leaf @a s.5;>up r.1"
+],
+[
+"Stag’s Pride",
+"you can’t be knocked back while charging",
+"roar;aura leaf s1.2;coat leaf;zone leaf @me;>none"
+],
+[
+"Forest Charge",
+"ghost deer run beside you",
+"ram;summon green deer n5 rush t-.2;trail leaf;>down* r.55"
+],
+[
+"Crown of Thorns",
+"antlers grow and hurt attackers",
+"guard;armor leaf thorn n18;hold leaf antler wear s1.8;hold leaf crown d.1;ring leaf n2;>push r.9"
+],
+[
+"Great Stag",
+"ride a giant spirit stag across the field",
+"raise z1.55;summon green deer s2.5 rush d2.2;path leaf flower s1.3;hold leaf antler wear;ring leaf n4 s1.7;>down* r.8"
+]
+],
+"Grovekeeper": [
+[
+"Thorn Vine",
+"a vine that whips and wraps enemies",
+"cast;whip leaf leaf s1.4;wrap leaf t.35;>bind r.36"
+],
+[
+"Healing Bloom",
+"a flower that heals those near it",
+"pray +ally;giant petal lotus @mid s.42 h0 d2.1;aura heal plus @both;drift petal petal n12;>none"
+],
+[
+"Bark Skin",
+"raises an ally’s Defense",
+"pray +ally;coat leaf d.1;armor sand slab d.1;armor honey scale @ally n14;aura leaf leaf @ally;>none"
+],
+[
+"Root Snare",
+"roots hold a whole group",
+"slam;spikes leaf thorn t.1;wrap leaf @all t.2;crack leaf;>bind* r.15"
+],
+[
+"Seed Burst",
+"plant seeds that pop when enemies pass",
+"lob;ball leaf seed n5 lob s.8;burst leaf @all flower t.9 s.8;>up* r.92"
+],
+[
+"Pollen Cloud",
+"makes enemies sleepy",
+"raise;cloud honey @all thin;drift petal petal n18;mark moon zed @all t.6;>sleep* r.5"
+],
+[
+"Treant Friend",
+"a walking tree joins you",
+"raise;spikes leaf flower ringed @side s.4;summon leaf treant solid;ring leaf @side s.6;>down r1.05"
+],
+[
+"Sun Garden",
+"a field of flowers that heals all allies",
+"raise +ally;sky honey d.1;spikes petal flower wide n30 s.7 d2.1;spikes petal lotus @both s.6 d2;pillar holy @mid s1.8 thin d2;aura heal plus @both;>none"
+],
+[
+"Regrowth",
+"bring a fallen ally back from a seed",
+"pray +fallen;giant leaf seed @ally s.3 h.3 d.8;pillar heal @ally up t.5;spikes petal flower @ally t.5 s.8;aura leaf leaf @ally t.6;>none"
+],
+[
+"Ancient Forest",
+"a whole forest grows and fights for you",
+"raise z1.5;spikes leaf tree wide n16 s1.7 d2.2;spikes leaf thorn t.6 d1.6;summon leaf treant n2 guard solid s1.3 d2.3;drift leaf leaf n26;>bind* r.65"
+]
+],
+"Mist Strider": [
+[
+"Mist Bolt",
+"a cold shot that lowers accuracy",
+"cast;ball ice snow s1;cloud ice @a t.36 s.9;>blind r.38"
+],
+[
+"Fog Bank",
+"thick mist that hides allies",
+"raise +ally hide;cloud wind @all d.1;cloud wind @me s1.4;cloud wind @ally s1;>query*"
+],
+[
+"Glide Step",
+"run without touching the ground",
+"dash;trail wind s1.4;path wind;ring wind n2 s.6;>none"
+],
+[
+"Misty Double",
+"leave a copy made of fog",
+"stand;clone wind n1 d2.2;cloud wind @side s.6;>query"
+],
+[
+"Cold Breath",
+"slows everyone in front",
+"roar;beam ice s2.6 snow;cloud ice @all t.2;>slow* r.25"
+],
+[
+"Fade",
+"attacks pass through you briefly",
+"calm ghost;cloud wind @me s.8 thin;ball steel arrow @me t.4 d.1;clone wind n2 thin;>none"
+],
+[
+"Lost Path",
+"enemies in the mist walk in circles",
+"raise;cloud wind @all s1.2;path echo foot ringed;mark arc query @all;>walk*"
+],
+[
+"Frost Dew",
+"mist turns into sharp ice",
+"push;cloud ice @all d1.1;spikes ice shard wide n26 s.7 t.6;>ice* r.7"
+],
+[
+"Everywhere at Once",
+"teleport freely inside your mist",
+"stand blink;cloud wind @all s1.2;clone wind n4 @all thin;cloud wind @me;>fear*"
+],
+[
+"Sea of Fog",
+"mist covers everything, and your copies attack from all sides",
+"raise z1.45;tide wind flood d2.3;cloud wind @all s1.8 d2.3;clone wind n6 @all;slash wind @all n5 t.6;>down* r.8"
+]
+],
+"Mauler": [
+[
+"Heavy Paw",
+"a slow, crushing swipe",
+"claw;slash honey s1.5;slash honey @a s1.1;burst sand @a s.7;>push"
+],
+[
+"Bear Hug",
+"grab and squeeze an enemy",
+"dash;wrap honey @a paw s1.2;burst honey heart @a d.1;aura red @a t.4;>squash r.1"
+],
+[
+"Ground Pound",
+"slam both fists down",
+"slam;ring sand n3 s1.3 rock;crack stone ringed @front s1.1;>up*"
+],
+[
+"Tree Swing",
+"pull up a log and use it as a club",
+"lob p:log;slash sand s2 low;burst sand log @a s.7 t.03;>push* r.03"
+],
+[
+"Angry Now",
+"getting hit raises your damage",
+"roar;aura red s1.2;mark red bang @me;aura fire t.6 s1.1;>fear*"
+],
+[
+"Boulder Throw",
+"toss a rock at a group",
+"lob;ball stone rock s2.2 lob;burst sand rock t.36 s1.2;>down* r.36"
+],
+[
+"Rolling Bear",
+"curl up and roll over enemies",
+"ram roll;trail sand;cloud sand @me s.6;burst sand @far s.8 h.3;>down* r.02"
+],
+[
+"Skull Rattler",
+"a double slap that stuns for a long time",
+"push;burst gold @a s.9 star;ring gold tall @a s.5;mark gold star @a t.3 turn;giant honey paw d.1;>stun"
+],
+[
+"Wild Rampage",
+"attack without stopping",
+"claw;slash red @all n8 gap.1 s1.2;aura red s1.2;crack red ringed @far t.3;>hit*"
+],
+[
+"Avalanche",
+"become a huge bear spirit and flatten the area",
+"roar z1.7;summon honey bear s2.6 t.1 d2.3;ring sand n4 s1.9 t1 rock;tide sand s1.4 rock t.7;crack honey ringed s1.8 t1;>down* r1.05"
+]
+],
+"Den Guardian": [
+[
+"Bear Wall",
+"stand tall and block everything in front",
+"guard;wall honey d.1;summon honey bear guard s1.5 @mid d.1;dome honey s1.2;giant honey shield @front s.6 h.9 ghost;>push*"
+],
+[
+"Protective Roar",
+"enemies turn on you, not your friends",
+"roar;ring red tall go n4;mark red bang @all;ring red n2;>turn*"
+],
+[
+"Thick Fur",
+"take less damage for a while",
+"guard;coat honey;armor sand scale n20;aura honey;>none"
+],
+[
+"Cozy Den",
+"a safe spot that heals slowly",
+"calm +ally;dome honey @mid d.1;dome sand s1.6;aura heal plus @both;zone honey @me s1.4;>none"
+],
+[
+"Shoulder Block",
+"jump in front of an ally’s attacker",
+"ram +ally;burst sand @a s.9;dome honey @ally;>push r.08"
+],
+[
+"Winter Sleep",
+"nap to recover lots of Health",
+"rest;mark moon zed @me s1.3;dome moon thin;aura heal plus t.4 n26;drift moon snow n10;>none"
+],
+[
+"Mama Bear",
+"hit harder when an ally is hurt",
+"roar +ally;aura pink heart;mark red heart @ally;aura red t.6 s1.2;slash red @a t.6 n2;>hit r.7"
+],
+[
+"Immovable",
+"nothing can move or stun you",
+"guard;coat stone;zone stone @me star;spikes stone rock ringed @me n12 s.6;>none"
+],
+[
+"Den Mates",
+"share your huge Health with allies",
+"calm +ally;chain red @ally rope;drain red heart @me n10 to:ally;aura heal heart @both;>none"
+],
+[
+"Mountain Guardian",
+"grow as big as a hill and shield everyone",
+"guard z1.8 +ally;clone honey s2.4;dome honey s2.3 d2.3;spikes stone rock ringed @me n16 s1.6;>push*"
+]
+],
+"Honey Alchemist": [
+[
+"Sticky Honey",
+"a jar that glues enemies down",
+"lob;ball honey jar lob s1.1;pool honey t.36 s1.1 drop;wrap honey dot t.4;>bind r.38"
+],
+[
+"Honey Potion",
+"throw a healing drink",
+"lob +ally;ball honey flask @ally lob s1;aura heal plus @ally t.38;pool honey @ally t.38 s.6;>none"
+],
+[
+"Bee Swarm",
+"bees chase and sting",
+"raise;swarm honey bee n16;>fear* r.7"
+],
+[
+"Spicy Mead",
+"drink it and breathe fire",
+"drink;hold red mug t-.4 d.9;beam fire s2.8 t.5 d1.1 flame;burst fire @a t.7 s.9;>burn* r.75"
+],
+[
+"Royal Jelly",
+"makes one ally much stronger",
+"cast +ally;hold gold jar s1.3;aura gold crown @ally;aura gold up @both;>none"
+],
+[
+"Hive Bomb",
+"a beehive that keeps releasing bees",
+"lob;giant honey jar d.1;ball honey comb lob s1.9;swarm honey bee @a n18 t.36;burst honey comb t.36 s.8;>fear* r.6"
+],
+[
+"Golden Glaze",
+"hardened honey armor",
+"raise;armor honey comb n16;coat honey;>none"
+],
+[
+"Bubbling Brew",
+"a random strong potion effect",
+"raise;hold rain flask s1.6;burst rain @me h2.1 s1 bubble t.2;aura rain bubble;mark rain query @me t.8;>none"
+],
+[
+"Queen Bee",
+"a giant bee fights beside you",
+"raise;summon honey bee s2.2;hold gold crown d.1;swarm honey bee n6 t.3;>hit r1.05"
+],
+[
+"Honey Flood",
+"a golden wave heals friends and traps every enemy",
+"raise z1.35 +ally;tide honey s1.5 comb;pool honey @all t.8 s1.2 drop;aura heal plus @both t.5;>bind* r.7"
+]
+],
+"Claw Dancer": [
+[
+"Twirling Claws",
+"a spinning combo",
+"spin;slash gold low n4 gap.15 s1;twister gold @me s.9 petal;>hit*"
+],
+[
+"Cat Leap",
+"jump off walls and enemies",
+"leap;ring wind n2 s.4;slash gold @a n2;path wind paw;>hit r.05"
+],
+[
+"Side Flip",
+"dodge and slash back",
+"hop;trail petal;clone petal n1 thin;slash gold t.45 s1.1;>hit r.5"
+],
+[
+"Tempo Up",
+"each hit without being hurt speeds you up",
+"dance;aura gold note;orbit gold clock n1;slash gold @a n5 gap.13;aura wind up t.6;>hit"
+],
+[
+"Ribbon Cut",
+"a long, graceful slash",
+"swing p:none;whip pink petal s1.3 flat;slash pink s1.5;>hit*"
+],
+[
+"Always Land on Feet",
+"being thrown does nothing to you",
+"hop;ring wind @me n2 s.6;mark gold paw @me;hold wind bigwing d.1;cloud sand @me t.35 s.4 d.7;>none"
+],
+[
+"Mirror Dance",
+"copy an enemy’s last move",
+"dance;clone steel n1;chain steel @side d.1;giant steel shield d.1;orbit steel gem n4;>query"
+],
+[
+"Hundred Scratches",
+"a flurry on one target",
+"claw;slash gold @a n12 gap.07 s1.1;burst gold @a t.9 s.8 star;>stun"
+],
+[
+"Final Encore",
+"repeat your whole last combo",
+"dance;clone gold n2;slash gold n4 t.1;slash gold n4 t.7 s1.3;drift gold petal n16;>hit* r.2"
+],
+[
+"Dance of Nine Lives",
+"nine ghostly cats dance and strike with you",
+"dance z1.35;sky dark stars;summon pink cat n9 guard d1.0;summon pink cat n9 rush t.6;slash pink @all n6 t1;>down* r1.2"
+]
+],
+"Lucky Charm": [
+[
+"Coin Toss",
+"heads heals you, tails hurts an enemy",
+"cast;hold gold coin toss s1.3 d1;aura heal plus t.7 d1.3;burst gold coin @a t.9 s.7;>hit r.95"
+],
+[
+"Lucky Paw",
+"raises an ally’s chance of big hits",
+"raise +ally;hold gold paw s1.6;aura gold leaf @ally;mark gold up @ally;>none"
+],
+[
+"Black Cat",
+"gives an enemy bad luck",
+"point;summon ink cat s1.4;cloud ink @a t1 s.6 d1;mark ink skull @a t1;>fear r1"
+],
+[
+"Cat Nap",
+"a quick heal for the group",
+"rest +ally;mark moon zed @me;aura heal plus @both;dome honey thin s1.5;>none"
+],
+[
+"Four-Leaf Shield",
+"may block a hit completely",
+"guard;dome leaf;orbit leaf leaf n4 s1.5;mark leaf star @me;>push r.9"
+],
+[
+"Roll the Dice",
+"a random strong effect",
+"lob;giant gold dice @front s.32 h.2 d2;ball gold dice n2 lob s1.1;burst rain t.5 star s1.2;>push* r.52"
+],
+[
+"Tripped Up",
+"enemies stumble and drop weapons",
+"point;pool ink d.1;spikes honey petal line n6 s.5;ring gold low s1.4;mark gold star @all t.4 turn;rain steel dagger @a n4 t.4 d1 s.8 stick;>down* r.2"
+],
+[
+"Jackpot",
+"if you’re lucky, all skills are ready again",
+"raise;orbit gold coin n10 quick;burst gold coin @me h2 s1.4 t.4;ring gold n3;mark gold star @me s1.4 turn;>none"
+],
+[
+"Borrowed Life",
+"an ally survives one killing blow",
+"pray +ally;mark gold heart @ally;dome gold @ally;summon gold cat guard @ally s.8;>none"
+],
+[
+"Golden Cat",
+"a giant lucky statue makes every hit a big hit",
+"raise z1.4;giant gold catstatue @far s1.05 h0 d2.2;rain gold coin n30 s.8 t.3 d1.9;ring gold @far n4 s1.6 t.32;aura gold star;>fear* r.35"
+]
+],
+"Phantom Thief": [
+[
+"Snatch",
+"steal an item while striking",
+"dash p:none;drain gold gem n5;slash arc @a;hold gold gem t.6 d1.3;>query r.05"
+],
+[
+"Card Throw",
+"sharp cards that fly straight",
+"cast;ball red card n5 s1.1;burst red card @all t.36 s.5;>hit* r.36"
+],
+[
+"Grapple Line",
+"swing across gaps and rooftops",
+"hop;chain steel sky rope @far;ball steel harpoon sky;trail arc;>none"
+],
+[
+"Calling Card",
+"marked enemies drop better loot",
+"cast;ball red card s1.3;mark red card @a s1.4 t.36;mark gold coin @a t.8;>none"
+],
+[
+"Quick Disguise",
+"walk past guards unnoticed",
+"calm;cloud arc @me s.8 d.8;hold arc mask s1.6 wear;clone steel here thin;>query*"
+],
+[
+"Steal Strength",
+"take an enemy’s Strength for a while",
+"point;drain red fist n5;aura red fist t.7;mark red down @a;>slow"
+],
+[
+"Stage Lights",
+"a flash that blinds everyone",
+"raise;pillar gold @me;pillar gold @far s2;burst holy @me h2.2 s2;>blind*"
+],
+[
+"Ghost Hands",
+"steal from far away",
+"push;ball teal palm n3 s1 ret ghost;drain gold coin n8 t.45;>query* r.36"
+],
+[
+"Perfect Escape",
+"leave any trap or fight at once",
+"stand hide;cloud smoke @me s1 d1.1;burst arc card @me s1;>query*"
+],
+[
+"Grand Heist",
+"stop time and rob every enemy of weapons and power",
+"dash z1.25;sky dark clock gold;clone arc n5 @all thin;drain gold gem @all n8 t.4;rain steel sword n10 t.9 s1;>freeze* r-.1"
+]
+],
+"Sky Diver": [
+[
+"Dive Bomb",
+"drop from the air talons first",
+"fly dive;trail wind;burst sand @a s.8 h.2;slash wind @a n2;ring sand @a;>down r.3"
+],
+[
+"Updraft",
+"a burst of wind throws you high into the sky",
+"fly;pillar wind @me up s1.3;twister wind @me s1.1 feather;>none"
+],
+[
+"Wing Slap",
+"knock enemies aside",
+"spin;slash wind s1.6 low;ring wind s1.3 feather;>push*"
+],
+[
+"Snatch and Drop",
+"carry an enemy up, then let go",
+"fly;chain wind @a d.1;twister wind s.8;ring sand @a t1.3;>toss"
+],
+[
+"Air Dash",
+"change direction in mid-air",
+"fly;trail wind s1.4;path wind d.1;ring wind tall go n3;ring wind tall @me;>none"
+],
+[
+"Tailwind",
+"each dive makes the next faster",
+"fly dive;trail wind s1.5;aura wind up s1.2;twister wind @me s.9;burst wind @a t.35 s.8;>hit r.35"
+],
+[
+"Razor Wings",
+"cut everyone you fly past",
+"dash;trail steel feather;hold steel bigwing beh s1.4;slash steel @all n4 s1.2;>hit*"
+],
+[
+"Cyclone",
+"spin up a tornado",
+"spin;twister wind @far s2 feather d2.2;cloud sand @a thin;>toss* r.3"
+],
+[
+"King of the Sky",
+"fly faster and hit harder while you’re in the air",
+"fly;hold gold crown wear s1.2;aura gold s1.2;ring gold tall @me;rain gold feather n16;>fear*"
+],
+[
+"Sky Breaker",
+"dive from above the clouds and split the ground",
+"fly dive z1.45;pillar wind @me up d.7 t-.3;pillar holy t.3 s1.6 d.8;burst holy @a t.35 s2;crack gold ringed @a t.35 s2;ring sand @a n4 s2 t.35;>down* r.36"
+]
+],
+"Songkeeper": [
+[
+"Sharp Note",
+"a sound that cuts",
+"sing;ball red note s1.6;slash red @a t.36;>hit r.36"
+],
+[
+"Song of Healing",
+"heals while you keep singing",
+"sing +ally;drift heal note;aura heal plus @both;>none"
+],
+[
+"Lullaby",
+"makes enemies drowsy",
+"sing;drift moon notes;mark moon zed @all t.4;>sleep* r.4"
+],
+[
+"March Beat",
+"allies move and attack faster",
+"sing +ally;ring gold n5;path gold up;aura gold note @both;>none"
+],
+[
+"Echo Song",
+"the last song plays again by itself",
+"sing;clone gold n1 thin;drift gold note n12;drift echo note n12 t.7;ring echo @side t.7;>none"
+],
+[
+"Shriek",
+"breaks shields and stops spells",
+"roar;ring arc tall go n6;burst arc shard @a t.3 s.9;mark steel shield @a body d.3;>stun* r.35"
+],
+[
+"Duet",
+"a spirit bird sings a second song",
+"sing;summon gold songbird guard s1.7;drift gold notes n12;ring gold @side tall n2;>none"
+],
+[
+"Brave Anthem",
+"allies can’t be scared or stunned",
+"sing +ally;mark gold shield @both;aura gold star @both;ring gold n4;drift gold note;>none"
+],
+[
+"Song of Return",
+"a fallen ally stands up again",
+"sing +fallen;pillar holy @ally up d1.6;drift holy note n18;aura heal note @ally t.4;>none"
+],
+[
+"Dawn Chorus",
+"a thousand birds sing, healing friends and stunning enemies",
+"sing z1.4 +ally;sky honey sun gold;summon gold songbird n24 rush s1.2 d2.3;drift gold notes n26;aura heal plus @both;>stun* r.8"
+]
+],
+"Feather Sniper": [
+[
+"Quill Shot",
+"a feather fired like an arrow",
+"bow;ball gold quill s1.4;burst gold feather t.36 s.5;>hit r.36"
+],
+[
+"Perch",
+"settle on a high spot and aim better",
+"rest p:bow;giant stone slab d.1;pillar wind @me up d.8;mark gold target @a;hold gold eye;>none"
+],
+[
+"Feather Fall",
+"drift slowly while shooting",
+"fly p:bow;twister wind @me flat s1;ball gold quill n3 s1.1;drift wind feather round n12;>hit r.38"
+],
+[
+"Barbed Quill",
+"keeps hurting until pulled out",
+"bow;ball red quill s1.4;mark red quill @a body s1.2 t.36;rain blood drop @a n10 t.6 s.5;>hit r.38"
+],
+[
+"Wind Reader",
+"shots curve around cover",
+"bow;ball wind quill n2 curve s1.4;whip wind d.1;burst wind t.36 s.6;>hit r.36"
+],
+[
+"Triple Quill",
+"three feathers in one shot",
+"bow;ball gold quill n3 s1.5 tight;burst gold feather t.36 s.8;>hit r.36"
+],
+[
+"Falcon’s Focus",
+"zoom in and hit weak points",
+"bow;hold gold eye s1.4 t-.5;mark red target @a turn t-.4;beam red s.3 t-.3 d.4;ball gold quill s1.5 t.1;burst red t.46 s.6 star;>hit r.46"
+],
+[
+"Pinned Wings",
+"stops an enemy from moving or flying",
+"bow;ball steel quill n4 tight s1.2;spikes steel quill ringed @a s.6 t.36;wrap steel t.4;>bind r.36"
+],
+[
+"One Breath",
+"your next shot can’t miss",
+"bow;aura wind s1 t-.6;mark gold target @a s1.5;ball holy quill s2.2 t.05;burst holy t.42 s1.1;>down r.42"
+],
+[
+"Phoenix Quill",
+"a burning feather that turns into a phoenix",
+"bow z1.35;ball fire quill s2;burst fire t.36 s1.3;summon fire phoenix @a s1 d.1;summon fire phoenix s2.2 rush t.3 d2;pillar fire t.4 up s1.3;>burn* r.4"
+]
+],
+"Frenzy Reaver": [
+[
+"Jagged Bite",
+"causes heavy bleeding",
+"dash;jaws red s1.1;rain blood drop @a n12 s.6;>hit r.12"
+],
+[
+"Blood in the Water",
+"hit faster for each bleeding enemy",
+"claw;mark blood drop @all;pool blood @all s.6;slash blood @a n6 gap.1;aura red up;>hit*"
+],
+[
+"Thrash",
+"wild swings all around you",
+"spin;slash water n5 low gap.13 s1.2;rain water drop @me d.1;ring water s1.1;>push*"
+],
+[
+"Tail Smack",
+"knock an enemy into another",
+"spin;slash water low s1.4;burst water drop @a s.7;>pushside"
+],
+[
+"Extra Teeth",
+"lost Health becomes damage",
+"roar;aura blood tooth s1.1;ring red n2;hold red tooth s1.5;>fear*"
+],
+[
+"Chum",
+"throw bait that enemies fight over",
+"lob;ball blood drop lob s1.4;pool blood @mid t.36 s1;mark red heart @all t.5;>fight* r.5"
+],
+[
+"Never Stop",
+"while moving, you can’t be slowed",
+"ram;trail water s1.4;path water;aura water;>push*"
+],
+[
+"Anchor Swing",
+"swing a ship’s anchor in a circle",
+"spin p:none;slash steel n3 s1.8 low gap.2;orbit steel anchor n1 s1.9 quick d1.5;>push*"
+],
+[
+"Feeding Time",
+"each enemy you beat heals you a lot",
+"roar;drain blood n16 @all;aura heal plus t.6;jaws red t.1;>fallen"
+],
+[
+"Total Frenzy",
+"a storm of ghost sharks tears through every bleeding enemy",
+"roar z1.4;sky blood;summon water shark n12 rush s1.4 d2.2;twister water @far s1.8;rain blood drop n24;>down* r.75"
+]
+],
+"Tide Warden": [
+[
+"Water Whip",
+"a long, splashing strike",
+"swing p:none;whip water drop s1.5;burst water drop t.35 s.8;>hit r.36"
+],
+[
+"Bubble Shield",
+"a bubble that absorbs damage",
+"calm;dome water full bubble;aura water bubble;>none"
+],
+[
+"Soothing Tide",
+"a wave that heals allies",
+"push +ally;tide water s.9;aura heal plus @both;>none"
+],
+[
+"Undertow",
+"pull enemies off their feet",
+"push;tide water s.8 d1.1;ring water @a n3 s.8;>down* r.4"
+],
+[
+"Rain Call",
+"rain makes water skills stronger",
+"raise;sky water;rain water drop n46 d2.1;aura water drop;>none"
+],
+[
+"Coral Armor",
+"sharp coral protects an ally",
+"pray +ally;armor pink coral @ally n14;spikes pink coral ringed @ally s.5;>none"
+],
+[
+"Whirlpool",
+"traps and spins a group",
+"raise;twister water flat @far s1.9 d2.2;>whirl*"
+],
+[
+"Sea Wall",
+"a standing wave that stops attacks",
+"raise;wall water s1.3 d2.2;tide water d.1;rain ice drop @mid n10 s.5;>push*"
+],
+[
+"Pearl of Life",
+"saves an ally from falling",
+"pray +ally;hold moon orb s1.6;dome moon @ally;aura moon bubble @ally;>none"
+],
+[
+"Great Flood",
+"the sea rises, carrying allies and drowning enemies’ attacks",
+"raise z1.45 +ally;sky water;tide water flood s1.5 d2.3;tide water s1.6 t.3;>whirl* r.7"
+]
+],
+"Deep Ambusher": [
+[
+"Lunge from Below",
+"burst up under an enemy",
+"sneak emerge;pool water @me;pool water @a;burst water drop @a h.3 s1.1;pillar water up s.9;>up r.05"
+],
+[
+"Puddle Slip",
+"dive into any puddle and hide",
+"sneak sink;pool water @me s1.1;ring water n3 s.5;>query*"
+],
+[
+"Harpoon",
+"drag an enemy toward you",
+"lob;ball steel harpoon s1.6;chain steel rope pulls;>pull r.35"
+],
+[
+"Drag Under",
+"pull an enemy down and hold them",
+"point;pool water @a s1.2;twister water flat s.9;>sink r.2"
+],
+[
+"Fin Trick",
+"a fake fin leads enemies the wrong way",
+"point;pool water @side;spikes steel fin @side s1.1 d1.9;ring water @side;mark arc query @all;>turnside*"
+],
+[
+"Pressure",
+"crush an enemy with deep-sea weight",
+"push;dome water @a full d.1;pillar water s1.5 d1.8;ring dark @a n4 s.7;>squash r.1"
+],
+[
+"Ink Dark",
+"a black cloud that blinds",
+"raise;cloud ink @a s1.4;ball ink s1.2;>blind* r.3"
+],
+[
+"Deep Sense",
+"feel every enemy’s heartbeat",
+"calm;ring echo n5 s1.9;mark red heart @all t.4;>none"
+],
+[
+"Jaws Shut",
+"a bite that deals triple from hiding",
+"dash;cloud ink @me d.7 s.6;jaws steel s1.7;burst blood @a t.1 s.8;>down r.12"
+],
+[
+"Terror of the Deep",
+"the ground turns to dark water, and a giant shark strikes",
+"raise z1.6;pool ink @far s2.6 d2.3;summon water shark @a d.1;giant water sharkup s1.35 h1 t.4 d1.4;jaws water s2.3 t.75;burst water drop @a t.7 s1.8;>gone* r.8"
+]
+],
+"Hellbinder": [
+[
+"Blood Flame",
+"spend Health to throw strong dark fire",
+"cast;drain blood @me n8 t-.5 d.8;ball hell s1.4;aura dark @a t.4 fire;burst hell t.36 s1.1;>burn r.38"
+],
+[
+"Hell Chains",
+"bind enemies in burning chains",
+"push;chain hell @all;wrap hell @all link t.35;aura fire @all t.4 s.6;>bind* r.36"
+],
+[
+"Pain Into Power",
+"lose Health, deal more damage",
+"roar;drain blood @me;aura blood s1.3;coat blood;ring blood n2;>fear*"
+],
+[
+"Cinder Whip",
+"a long reach that burns",
+"swing p:none;whip hell s1.3;burst hell t.35 s.6;>burn r.36"
+],
+[
+"Boiling Blood",
+"enemies near you slowly burn",
+"raise;aura blood bubble @all;ring blood n3 s1.6;pool blood @all s.7;>burn*"
+],
+[
+"Hellhound",
+"a burning hound hunts one target",
+"point;gate hell @side s.5 flat d1;summon fire hound s1.1;burst fire t1 s.6;>down r1.05"
+],
+[
+"Feast of Embers",
+"absorb fires to heal",
+"calm;aura fire @all d.9 t-.4;drain fire flame @all n12;aura heal plus t.9;>none"
+],
+[
+"Brimstone Pillar",
+"a column of fire from below",
+"slam;crack hell @a ringed s.6;pillar hell s1.5 up;>up r.08"
+],
+[
+"Last Drop",
+"at low Health, skills cost nothing",
+"rest;aura blood s1.2 heart;hold blood drop s1.4;ring hell n2;>none"
+],
+[
+"Hell on Earth",
+"the ground cracks open, and all your attacks are doubled",
+"slam z1.4;sky hell;crack lava ringed s2 d2.2;pillar hell @all up d1.8 t.2;spikes fire flame wide n20 s1.2 t.3 d1.8;slash hell n2 s1.8 t.5;>burn* r.3"
+]
+],
+"Pact Keeper": [
+[
+"Mark of the Pact",
+"a marked enemy heals you when hit",
+"point;mark red scroll @a;zone red @a s.7 star;drain heal plus t.6;>hit r.5"
+],
+[
+"Fair Trade",
+"give an ally your Health or Energy",
+"push +ally;drain red heart @me n8 to:ally;aura water @ally t.6;chain red @ally rope;>none"
+],
+[
+"Horned Guard",
+"a demon shield that bites back",
+"guard;giant hell shield @front s.55 h.7 ghost;hold hell horn d.1;armor hell spike n12;jaws hell @front t1 s1;>push r1.05"
+],
+[
+"Signed in Fire",
+"a bound enemy burns if it runs",
+"point;mark hell scroll @a s1.2;zone fire @a s.8;aura fire @a t.7;>burn r.8"
+],
+[
+"Debt Collector",
+"take back damage you’ve received",
+"raise;drain blood @me n8 d.8 t-.5;hold gold scroll s1.3;burst blood @a t.5 s1;>hit r.5"
+],
+[
+"Family Contract",
+"you and your allies share one shield",
+"raise +ally;dome red @both;chain gold @ally rope;hold gold scroll;>none"
+],
+[
+"Fine Print",
+"steal an enemy’s buffs",
+"point;mark gold scroll @a;drain gold up n12;aura gold up t.8;>slow"
+],
+[
+"Bound Servant",
+"a pact demon protects you",
+"raise;gate hell @side s.6 flat d1.2;summon hell servant guard s1.15;dome hell thin;>none"
+],
+[
+"Unbreakable Oath",
+"you can’t fall while an ally stands",
+"pray +ally;chain gold @ally;coat gold;mark gold lock @both;>none"
+],
+[
+"Grand Contract",
+"all enemies share the damage any of them take",
+"raise z1.25;giant gold scroll @far s1.3 h2.6 ghost d2.2;chain red @all sky;zone red @all s.8 star;burst red @all t1.2 s.7;>hit* r1.2"
+]
+],
+"Soul Trickster": [
+[
+"Soul Pinch",
+"pull out a bit of soul to stun",
+"cast;drain teal wisp n6;mark teal flame @a body t.05 d.8;>stun r.05"
+],
+[
+"False Face",
+"look like the enemy for a while",
+"calm;cloud arc @me s.7 d.9;hold arc mask s1.6 wear d2;clone arc here thin;>query"
+],
+[
+"Trapdoor",
+"drop through the ground and pop up elsewhere",
+"sneak emerge;pool ink @me flat;gate dark @me s.5 flat d.9;gate dark @a s.6 flat t.1;burst dark @a t.35 s.6;>hit r.4"
+],
+[
+"Whisper",
+"enemies attack each other",
+"point;mark pink query @all;drift arc query n12;swarm arc wisp @all n6;>fight*"
+],
+[
+"Soul Jar",
+"store a beaten enemy’s soul for later",
+"push;drain teal flame n8;hold teal jar s1.4 t.3 d1.6;>fallen"
+],
+[
+"Puppet Strings",
+"control one weak enemy",
+"raise;strings arc @a;aura arc @a s.7;>puppet"
+],
+[
+"Nightmare",
+"enemies see what they fear most",
+"roar;clone dark s1.8;mark dark skull @all;cloud dark @all thin;>fear*"
+],
+[
+"Soul Swap",
+"trade Health amounts with an enemy",
+"push;drain red heart n8;ball teal heart n4 s.6 t.2;ring arc n2 s.6;>slow"
+],
+[
+"Many Lies",
+"five copies of you, each able to hurt",
+"dance;clone arc n4;burst arc @me star s.7;ball arc @all n3 t.8 s.8;>hit* r1.15"
+],
+[
+"Soul Carnival",
+"release every stored soul in a wild parade",
+"dance z1.3;sky arc stars;summon teal shade n7 rush;orbit rain mask n6 s1.4;burst rain @all star t1 s1.1;burst rain @me h2.6 star t.4 s1.2;>fight*"
+]
+],
+"Dragonlord": [
+[
+"Fire Breath",
+"a cone of flame",
+"cast;beam fire s3 flame d1.2;burst fire @a t.25 s1;>burn* r.2"
+],
+[
+"Dragon Claw",
+"a heavy rip",
+"claw;slash red @a n3 s1.2 gap.03;burst red s.6;>hit"
+],
+[
+"Hatchling Flap",
+"a flapping hop that starts a glide",
+"hop;twister wind @me flat s1.2;ring wind;cloud sand @me s.7 d.8;>none"
+],
+[
+"Smoldering Roar",
+"scares and burns enemies",
+"roar;ring fire tall go n4;cloud smoke @a thin;aura fire @all t.3;>fear*"
+],
+[
+"Tail Crash",
+"slam the ground with your tail",
+"spin;slash sand low s1.6;crack fire;ring sand s1.4 rock;>up*"
+],
+[
+"Take Flight",
+"shoot into the sky and knock down everyone below",
+"fly;pillar wind @me up s1.6;ring wind n4 s1.7;cloud sand @me;>down* r.1"
+],
+[
+"Strafing Fire",
+"breathe fire as you fly over",
+"fly;rain fire flame n10 d.1;spikes fire flame line n12 s1 d1.9;beam fire s2.4 flame d1.4;>burn* r.3"
+],
+[
+"Dragon’s Command",
+"weaker enemies kneel",
+"roar;hold gold crown wear s1.8;ring gold n4 s1.5;mark gold down @all;>bow*"
+],
+[
+"Star Breath",
+"white-hot fire that melts armor",
+"cast;beam holy s3.4 star d1.4;burst holy @all t.3 s1.1;pool lava @all t.6 s.7;>burn* r.3"
+],
+[
+"True Dragon",
+"become a giant ancient dragon, far bigger than a grown one",
+"roar z2;sky hell;clone fire s2.3;ring fire n4 s2;beam fire s5 flame t.5 d1.4;burst fire @all t.8 s1.4;>down* r.85"
+]
+],
+"Scale Sentinel": [
+[
+"Scale Bash",
+"ram with hardened scales",
+"dash;armor steel n12 d1.2;burst steel scale @a s.8;>push r.05"
+],
+[
+"Harden",
+"scales block most damage",
+"guard;coat steel;armor steel n24 s1.2;>none"
+],
+[
+"Tail Guard",
+"sweep away anyone behind you",
+"spin;slash steel low s1.6 n2;ring steel;>push*"
+],
+[
+"Shed Scales",
+"sharp scales fly at attackers",
+"guard;ball steel scale n11 round s1;armor steel boom;>hit*"
+],
+[
+"Under My Wing",
+"cover an ally completely",
+"guard +ally;hold red batwing d.1;dome red @ally;giant red batwing @ally s.5 h1.7 ghost;>push*"
+],
+[
+"Heat Shell",
+"absorb fire and magic",
+"guard;dome fire s1.1;ball fire t.3 @me d.1;drain fire flame n12;coat lava;>none"
+],
+[
+"Old Blood",
+"slowly heal, even in a fight",
+"rest;aura heal plus n28;aura blood heart;zone heal @me;>none"
+],
+[
+"Ground Shaker",
+"land hard and stun a group",
+"slam;crack stone ringed s1.6;ring sand n3 s1.7 rock;mark gold star @all t.3 turn;>stun* r.45"
+],
+[
+"Diamond Scales",
+"nothing can hurt you for a moment",
+"guard;coat ice;armor ice gem n20 s1.1;burst moon star @me d.1;orbit ice gem n6;>push r.9"
+],
+[
+"Ancient Shield",
+"grow enormous and guard everyone under your wings",
+"guard z2 +ally;clone gold s2.2;dome gold s2.4 d2.3;armor gold s1.6 n28;>push*"
+]
+],
+"Hoard Mage": [
+[
+"Coin Shot",
+"fire enchanted gold coins",
+"cast;ball gold coin n7 s1.1;burst gold coin @all t.36 s.5;>hit* r.38"
+],
+[
+"Gem Burst",
+"a ruby, sapphire or emerald explodes with its element",
+"cast;ball red gem s1.2;ball water gem t.4 s1.2;ball leaf gem t.8 s1.2;burst fire t.36 s.7;burst ice t.76 s.7 shard;burst leaf t1.16 leaf s.8;>hit r.38"
+],
+[
+"Glittering Ward",
+"a shield made of treasure",
+"calm;dome gold coin;orbit rain gem n6;orbit gold coin n8 low;>none"
+],
+[
+"Finder’s Keepers",
+"enemies you beat drop extra gold",
+"raise;rain gold coin @a n22 s.8;drain gold coin t.6;>none"
+],
+[
+"Cursed Coin",
+"whoever picks it up is weakened",
+"lob;ball ink coin s1.3 lob;aura dark @a t.4 skull;mark dark down @a t.4;>slow r.38"
+],
+[
+"Living Statue",
+"a golden guard fights for you",
+"raise;zone gold @side s.6;summon gold statue solid s1.1;burst gold @a t1 s.6;>down r1.05"
+],
+[
+"Spend It All",
+"the more gold you use, the bigger the blast",
+"push;orbit gold coin n14 quick d.7 t-.5;ball gold s2;burst gold coin t.36 s2;ring gold @a n3 s1.4 t.36;>down* r.38"
+],
+[
+"Crown of Ages",
+"an old crown doubles your Magic",
+"raise;hold gold crown wear s2;aura arc s1.4;pillar gold @me up;>none"
+],
+[
+"Vault Door",
+"lock an enemy inside your treasure room",
+"push;giant gold vault @a s.75 h0 d2.1;cage gold spear @a s1.2;zone gold @a;>gone r.3"
+],
+[
+"Mountain of Gold",
+"your whole hoard crashes down like a wave",
+"raise z1.55;tide gold s1.7 coin;rain gold gem n20 s1 d1.8;rain rain gem n14 s1;pool gold @all t1 coin;>down* r.65"
+]
+],
+"Devourer": [
+[
+"Huge Bite",
+"a slow bite that hits very hard",
+"claw;jaws red s1.9;burst sand @a t.1 s.6;>squash r.12"
+],
+[
+"Swallow",
+"eat a small enemy to heal",
+"claw;jaws leaf s1.8;drain leaf n8 t.4;aura heal plus t.7;>gone r.12"
+],
+[
+"Acid Spit",
+"melts armor",
+"cast;ball poison drop n6 s1.4;pool poison t.36 s1.2;mark steel shield @a body d.8 t.3;>poison r.38"
+],
+[
+"Eat Magic",
+"swallow a spell and gain Energy",
+"cast;ball arc @me d.1;drain arc star n16;aura arc t.6;>none"
+],
+[
+"Growing Hunger",
+"each meal raises your damage",
+"roar;drain leaf n10;clone red s1.35 thin;aura red up t.5;>fear*"
+],
+[
+"Spit Out",
+"fire a swallowed enemy like a cannonball",
+"push;ball sand straw s1.2;burst sand t.36 s1.2;>pushb* r.36"
+],
+[
+"Bottomless Belly",
+"store damage, then release it",
+"rest;drain red n12 t-.4 d1;aura red t.2 d.8;burst red @me t1 s2;>push* r1.05"
+],
+[
+"Inhale",
+"pull in everything in front of you",
+"push;drain wind @all n24 leaf;twister wind @mid s1;ring wind tall @mid;>pull*"
+],
+[
+"Taste of Power",
+"use a skill from an enemy you ate",
+"cast;hold arc flame s1.2;clone arc n1 thin;ball arc s1.4 t.3;burst arc t.66;>hit r.68"
+],
+[
+"World Eater",
+"grow huge and swallow the battlefield whole",
+"roar z2.1;sky dark;clone dark s2.6;jaws hell s4 t.6;drain dark rock @all n14 t.2;crack dark ringed @far s1.8;>gone* r.75"
+]
+],
+"Stone Coil": [
+[
+"Coil Crush",
+"wrap around an enemy and squeeze",
+"claw;wrap sand s1.3 n4;ring sand @a s.5;burst sand t.8 s.7;>squash r.3"
+],
+[
+"Rock Hide",
+"cover yourself in stone",
+"guard;coat stone;armor stone rock n20;>none"
+],
+[
+"Tail Pillar",
+"hold your tail up as a wall",
+"raise;giant stone column @front s.65 h0 d2;ring sand @front t.3 s.7;>push r.4"
+],
+[
+"Rolling Stone",
+"roll forward in a tight ball",
+"ram roll;trail sand;cloud sand @me s.7;burst sand rock @a s1;>down* r.06"
+],
+[
+"Ring of Rock",
+"circle allies to protect them",
+"slam +ally;spikes stone slab ringed @ally s.65 d2;spikes stone slab ringed @me s.8 d2;>push*"
+],
+[
+"Crystal Spikes",
+"crystals grow from your back",
+"raise;armor arc crystal n14;spikes arc crystal ringed @me s.8;>push r.9"
+],
+[
+"Slow Heart",
+"heal a lot while standing still",
+"rest;mark red heart @me s1.3;aura heal plus n26;zone heal @me;>none"
+],
+[
+"Landslide",
+"rocks pour down in one direction",
+"push;tide sand s1.3 rock;rain stone rock n20 s1.1;>down* r.6"
+],
+[
+"Earth’s Bones",
+"Defense is doubled near rock",
+"guard;spikes stone rock ringed @me n14 s.9;coat stone;mark stone shield @me;>none"
+],
+[
+"Mountain Coil",
+"become a mountain-sized wyrm and crush what’s inside your ring",
+"raise z2;clone stone s2.4;spikes stone spike ringed @far n22 s2 d2.1;ring sand @far n4 s1.7 rock;>squash* r.4"
+]
+],
+"Burrower": [
+[
+"Burst Up",
+"erupt from the ground under a target",
+"sneak emerge;crack sand ringed @a s.8;burst sand rock @a h.3 s1.2;>up r.05"
+],
+[
+"Dig",
+"go underground, where nothing can hit you",
+"sneak sink;burst sand rock @me h.1 s.8;pool sand @me;>query*"
+],
+[
+"Tremor Sense",
+"feel every step above you",
+"calm;ring sand n5 s1.9;mark sand foot @all t.4;>none"
+],
+[
+"Sinkhole",
+"the ground falls away under enemies",
+"slam;pool ink @a s1.3;crack sand ringed @a s1;cloud sand @a thin;>sink r.15"
+],
+[
+"Pebble Storm",
+"kick up a cloud of flying stones",
+"spin;twister sand @a s1.4 rock;cloud sand @a s1 thin;>hit*"
+],
+[
+"Hidden Tunnel",
+"a path your allies can use",
+"sneak +ally;gate sand @me s.6 flat;gate sand @ally s.5 flat;path sand foot;>none"
+],
+[
+"Collapse",
+"bring down your tunnels on enemies",
+"slam;crack sand s1.6;pool ink @all s.9 t.15;rain stone rock n16;>sink* r.35"
+],
+[
+"Many Holes",
+"pop up at five places in a row",
+"sneak sink;burst sand rock @side h.2 s.7;burst sand rock @a h.2 t.25 s.7;burst sand rock @b h.2 t.5 s.7;burst sand rock @c h.2 t.75 s.7;pool ink @all s.6;>up* r.3"
+],
+[
+"Quicksand",
+"a wide area that traps feet",
+"push;pool sand @far s2.2;twister sand flat @far s1.6;>sink* r.2"
+],
+[
+"Great Quake",
+"dive deep, then burst up and break the land apart",
+"sneak emerge z1.7;crack lava ringed @a s2.4;spikes stone rock wide n26 s2;burst sand rock @a s2.4;ring sand @a n4 s2 rock;>up* r.05"
+]
+],
+"Siege Breaker": [
+[
+"Boulder Fist",
+"a punch that breaks walls",
+"punch;burst sand rock @a s1.1;wall stone brick d.5 t-.6 @a n5;>push r.03"
+],
+[
+"Launch Arm",
+"fire your fist and call it back",
+"punch;ball stone fist s1.6 ret;burst sand t.36 s.6;>push r.36"
+],
+[
+"Heavy Steps",
+"each step shakes enemies",
+"slam;ring sand n2 s1 rock;ring sand n2 s1.5 t.5 rock;crack stone ringed s1.1;>up*"
+],
+[
+"Catapult",
+"throw a rock, or a friend",
+"lob;ball stone rock s2.2 lob;burst sand rock t.36 s1;>down* r.38"
+],
+[
+"Battering Ram",
+"charge that destroys shields",
+"ram;trail sand;mark steel shield @a body d.4 t-.3;burst steel shield @a s1;>down r.08"
+],
+[
+"Drill Hand",
+"bores through armor",
+"punch;ball steel shard s2.4 spin d.1;beam gold s1.6 star d1.1;twister steel @a s.5;burst gold @a t.2 s.6;>squash r.1"
+],
+[
+"Overheat",
+"more damage, but you slowly lose Health",
+"roar;coat lava;aura fire s1.3;cloud smoke @me h2 thin;>fear*"
+],
+[
+"Wrecking Ball",
+"swing a huge ball on a chain",
+"spin;chain steel d.1;orbit stone disc n1 s2.6 quick d1.5;slash steel n3 s1.9 low gap.2;>push*"
+],
+[
+"Shockwave Clap",
+"clap to flatten everything ahead",
+"push;ring wind tall go n4 s1.5;wave wind s2;crack stone;>down* r.4"
+],
+[
+"City Crusher",
+"grow as tall as a tower and smash the area",
+"slam z2.1;clone stone s2.4;giant stone fist s1.5 t.3;crack lava ringed @a s2 t.62;ring sand @a n4 s2 t.62 rock;>down* r.64"
+]
+],
+"Living Fortress": [
+[
+"Brick Wall",
+"grow a wall from your arm",
+"guard;wall stone brick n6;ring sand @front s.6;>push*"
+],
+[
+"Swap Arm",
+"change to a shield, hammer or cannon arm",
+"raise;orbit stone shield n1 s1.5 d.8 t-.4;orbit stone hammer n1 s1.5 t.3 d.9;orbit stone cannon n1 s1.5 t1 d.9;>none"
+],
+[
+"Repair",
+"rebuild your lost Health with rubble",
+"calm;drain stone rock @front n16;aura heal plus t.6;ring heal;>none"
+],
+[
+"Swap Legs",
+"wheels for speed, or roots to stand firm",
+"hop;orbit stone clock d.1;orbit steel halo n2 low s1.2 d1;spikes leaf thorn ringed @me s.6 t.8;>none"
+],
+[
+"Arrow Slits",
+"shoot from holes in your body",
+"guard;ball gold arrow n9 round s1.1;ball gold arrow n5 t.35;>hit* r.4"
+],
+[
+"Safe Inside",
+"an ally rides in your chest",
+"calm +ally;chain gold @ally rope d1;dome gold s1.1;mark gold heart @me;>none"
+],
+[
+"Swap Head",
+"see far, or roar to stun",
+"roar;hold echo eye s1.6 t-.3 d1;ring gold tall go n4 t.3;mark gold star @all t.6 turn;>stun* r.6"
+],
+[
+"Moat",
+"water surrounds you and slows enemies",
+"slam;pool water @me s2 d2.2;ring water n3 s1;twister water flat @me s1.4;>slow*"
+],
+[
+"Backup Parts",
+"rebuild yourself once after falling",
+"rest;drain stone rock @me n18;pillar holy @me up t.3;aura gold rock;>none"
+],
+[
+"Walking Castle",
+"become a castle with towers, walls and cannons",
+"raise z1.9;clone stone s1.9;spikes stone tower ringed @me n6 s1.8 d2.3;wall stone brick n9 s1.5;giant steel cannon @side s.8 h0 d2.2;ball fire bomb n6 t.7 @all lob;burst fire @all t1.1;>down* r1.12"
+]
+],
+"Core Shifter": [
+[
+"Core Beam",
+"a ray from your chest",
+"push;beam echo s1.8;burst echo t.15 s.8;>push r.15"
+],
+[
+"Fire Core",
+"switch to fast attacks and burning hits",
+"roar;coat fire;aura fire s1.2;burst fire @me s.8;>fear*"
+],
+[
+"Stone Core",
+"switch to high Defense",
+"guard;coat stone;armor stone rock n18;>none"
+],
+[
+"Ice Core",
+"switch to slowing and freezing",
+"roar;coat ice;aura ice snow;ring ice n3 snow s1.3;>slow*"
+],
+[
+"Core Flash",
+"switching cores sends out a blast",
+"raise;burst rain @me s1.8 star;ring rain n4 s1.3;>push*"
+],
+[
+"Storm Core",
+"switch to lightning and speed",
+"roar;coat zap;zap zap n3;aura zap s1.2;>hit* r.12"
+],
+[
+"Magnet Pull",
+"drag metal and armored enemies in",
+"push;ring arc @me n3 s1.2 tall;drain steel shield n8;beam arc s1;>pull*"
+],
+[
+"Twin Cores",
+"use two cores at the same time",
+"raise;orbit fire orb n1 s1.4;orbit ice orb n2 s1.3;coat arc;ring arc n2;>none"
+],
+[
+"Core Drain",
+"take the Energy out of an enemy",
+"push;drain zap spark n18;aura zap t.6;>slow"
+],
+[
+"Core Overload",
+"every core shines at once with all its powers",
+"roar z1.6;coat rain;orbit rain orb n7 s1.8;beam holy s1.3 @all t.4 d1.2;zap zap @sky n8 s1.3 t.5;burst rain @all t.7 s1.2 star;ring rain n4 s1.8;>down* r.72"
+]
+],
+"Fang Duelist": [
+[
+"Viper Stab",
+"a quick stab that poisons",
+"punch p:dagger;slash poison @a s.7;aura poison bubble @a t.15;>poison"
+],
+[
+"Sway",
+"lean away from hits and counter",
+"dodge p:dagger;clone poison n1 thin;slash steel @a t.45;>hit r.5"
+],
+[
+"Twin Fangs",
+"two daggers, two hits",
+"claw p:dagger;slash poison @a n2 gap.25 s1.1;ball poison tooth n2 tight;>hit"
+],
+[
+"Feint",
+"a fake attack that opens their guard",
+"swing p:dagger;clone steel n1 thin go;slash steel @a t.5 s1.2;mark gold bang @a t.2 d.6;>stun r.1"
+],
+[
+"Tail Trip",
+"knock an enemy down with your tail",
+"spin p:none;slash leaf low s1.6;ring sand low;>down r.05"
+],
+[
+"Numbing Cut",
+"slows the enemy’s attacks",
+"swing p:dagger;slash ice @a;aura ice snow @a;>slow"
+],
+[
+"Duelist’s Eyes",
+"one-on-one, see attacks early",
+"guard p:dagger;hold gold eye s1.5;mark gold target @a turn;zone gold @mid s1.4;>none"
+],
+[
+"Heart Piercer",
+"triple damage to poisoned enemies",
+"punch p:dagger;aura poison @a t-.5 d.7;beam poison s.7 d.3;burst blood heart @a s.9;>down"
+],
+[
+"Blur of Scales",
+"strike ten times in a moment",
+"claw p:dagger;clone poison n2 thin;slash poison @a n10 gap.08 s1.15;burst poison t.9 s.8;>stun"
+],
+[
+"King Cobra",
+"a giant cobra spirit copies all your attacks",
+"claw p:dagger z1.5;summon poison cobra s1.9 guard d2.3;clone poison d.1;slash poison @all n3 s1.6 t.3;jaws poison s2.2 t.8;>down* r.9"
+]
+],
+"Shedskin Monk": [
+[
+"Coiled Palm",
+"a strike that builds up as you wait",
+"push;orbit gold n5 quick d.7 t-.6;ball gold palm s1.5;burst gold t.36 s1;>push r.36"
+],
+[
+"Shed Skin",
+"drop your skin to remove bad effects",
+"calm;clone sand n1 thin;burst holy scale @me s.8;aura heal;>none"
+],
+[
+"Slither Step",
+"slide around an enemy",
+"dash;path leaf;trail leaf;ring leaf @a s.5;>query r.1"
+],
+[
+"Flowing Strikes",
+"a chain of soft, fast hits",
+"claw p:none;ball water palm n4 s.9;slash water @a n5 gap.15 s.8;>hit"
+],
+[
+"Inner Calm",
+"heal while dodging",
+"hop;aura heal plus;clone water n2 thin;ring heal n2 s.6;>none"
+],
+[
+"Empty Skin",
+"your old skin stays behind as a decoy",
+"stand blink;clone sand n1;mark sand query @a;cloud sand @me s.4 d.6;>hit"
+],
+[
+"Pressure Points",
+"blocks an enemy’s skills",
+"claw p:none;mark red dot d.1;burst red @a s.3 h.7;burst red @a s.3 h1.1 t.15;burst red @a s.3 h1.5 t.3;mark red lock @a t.45;>freeze r.4"
+],
+[
+"Iron Coil",
+"your body becomes hard as metal",
+"guard;coat steel;ring steel n2;twister steel @me s.9;>none"
+],
+[
+"New Skin",
+"return to full Health once per fight",
+"raise;burst sand scale @me s1;coat holy t.2;pillar heal @me up;aura heal plus n26;>none"
+],
+[
+"Eternal Serpent",
+"be reborn stronger each time you fall, for 20 seconds",
+"raise z1.35;summon gold cobra guard s1.5 d.1;twister gold @me s1.6 star;pillar holy @me up d1.9 s1.4;aura gold s1.6;burst gold @me t1 s1.8 star;coat gold;>push* r1"
+]
+],
+"Venomancer": [
+[
+"Venom Spit",
+"poison from range",
+"cast;ball poison drop n3 s1.3 tight;pool poison t.36 s.7;>poison r.36"
+],
+[
+"Stone Gaze",
+"a stare that paralyzes",
+"roar;hold gold eye s1.5;beam stone s1.1 d.7;coat stone d.1;>stone r.2"
+],
+[
+"Toxic Cloud",
+"poison gas that spreads",
+"raise;cloud poison @all s1.1 bubble;>poison* r.3"
+],
+[
+"Snake Nest",
+"small snakes attack for you",
+"slam;summon poison snake n5;pool poison @side s.6;>fear* r.9"
+],
+[
+"Brew Antidote",
+"cures and protects allies",
+"pray +ally;hold heal flask s1.4;aura heal bubble @both;dome heal @ally;>none"
+],
+[
+"Slow Death",
+"poison grows worse with time",
+"point;aura poison skull @a s.8;mark poison clock @a turn;pool poison t.5;>poison r.2"
+],
+[
+"Acid Pool",
+"a puddle that melts armor",
+"lob;ball poison flask lob s1.1;pool poison t.36 s1.4 bubble;mark steel shield @a body t.4 d.7;>sink2 r.45"
+],
+[
+"Spread the Sickness",
+"poison jumps between enemies",
+"push;aura poison @a d.8 t-.3;zap poison n3 t.2;cloud poison @b t.4;cloud poison @c t.55;>poison* r.4"
+],
+[
+"Venom Bloom",
+"all poison on enemies bursts at once",
+"raise;aura poison @all t-.4 d.9;burst poison @all t.5 s1.2 petal;spikes poison lotus @all t.5 s.8;>up* r.52"
+],
+[
+"Gorgon’s Gaze",
+"every enemy in sight turns to stone",
+"roar z1.35;hold gold eye s2.4 d2.2;sky stone d.1;beam gold @all s1.4 d1;ring stone n4 s1.7;clone poison s1.8 thin;>stone* r.3"
+]
+],
+"Boneshaper": [
+[
+"Bone Spike",
+"a sharp bone shoots up from the ground",
+"slam;spikes bone bonespike n5 s1.35;crack bone;>up r.06"
+],
+[
+"Rib Cage",
+"bones close around an enemy and hold them",
+"raise;cage bone rib s1.05;>bind r.1"
+],
+[
+"Branch Blade",
+"grow a blade from your horn branches",
+"swing p:none;edge bone d.1;slash bone s1.3;slash echo t.18 s1.35;hold bone antler wear;>hit*"
+],
+[
+"Bone Shards",
+"sharp splinters burst in every direction",
+"raise;ball bone shard n13 round s1.1;burst bone bone @me s1;>hit*"
+],
+[
+"Skeletal Arm",
+"a giant bone arm smashes where you point",
+"point;giant bone palmdown s1;crack bone ringed @a t.32;>squash r.33"
+],
+[
+"Marrow Drain",
+"turn an enemy’s strength into Health",
+"push;drain bone bone n8;drain red n10;aura heal plus t.8;>slow"
+],
+[
+"Stalactite Drop",
+"stone spikes fall from above",
+"raise;rain sand shard n24 s1.6 stick;>hit* r.3"
+],
+[
+"Bone Armor",
+"plates that burst outward when they break",
+"guard;armor bone scale n18 boom;armor bone bone n10 boom;burst bone bone @me t1.4 s1.1;>push r1.45"
+],
+[
+"Fossil Beast",
+"raise an ancient cave beast to fight for you",
+"slam;spikes bone bonespike ringed @side s.5;summon bone beast s1.35;crack bone ringed @side s.6;>down r1.05"
+],
+[
+"Cathedral of Bone",
+"giant bones rise across the whole battlefield",
+"raise z1.6;spikes bone rib d.1;cage bone rib @far s2.6 d2.3;spikes bone bonespike wide n26 s1.8 d2.2;spikes bone bonespike ringed @me n12 s1.7;ring echo n4 s1.8;>up* r.2"
+]
+],
+"Echo Oracle": [
+[
+"Resonance",
+"a note that heals allies, then heals again when it echoes back",
+"sing +ally;ring echo @both n3;aura heal plus @both d1;ring echo @both n3 t1;aura heal plus @both t1 d1.2;>none"
+],
+[
+"Echo Wall",
+"a wall of sound that sends spells back",
+"push;wall echo s1.1;ball hell t.2 @mid d.1;ring echo tall go n5 t.3;>push* r.7"
+],
+[
+"Cave Sense",
+"reveals hidden enemies and traps",
+"calm;ring echo n6 s2;mark echo eye @all t.5;>none"
+],
+[
+"Ringing Crystal",
+"a crystal that heals allies with each chime",
+"slam +ally;giant echo crystal @mid s.5 h0 d2.2;ring echo @mid n5 t.35;aura heal plus @both t.5;>none"
+],
+[
+"Answering Call",
+"an ally’s next skill happens twice",
+"sing +ally;ring echo tall @ally n3;clone echo d.1;mark echo notes @ally;orbit echo star n2 @ally;>none"
+],
+[
+"Bone Charm",
+"blocks one heavy hit for an ally",
+"pray +ally;mark bone skull @ally;dome bone @ally;armor bone bone @ally n8;>none"
+],
+[
+"Quiet Deep",
+"no enemy can cast spells in the area",
+"raise;dome echo @far s2;mark echo lock @all;zone echo @far s1.8;>freeze*"
+],
+[
+"Voices of the Past",
+"old echoes warn allies, so they dodge easily",
+"sing +ally;summon echo shade n3 guard s.95;drift echo note n10;ring echo @both n2;>none"
+],
+[
+"Call Back",
+"your voice brings a fallen ally back",
+"sing +fallen;ring echo tall go @me n3;drift echo note n16;pillar echo @ally up t.4 d1.5;aura heal plus @ally t.6;>none"
+],
+[
+"Endless Echo",
+"every heal and shield keeps repeating for 15 seconds",
+"raise z1.35 +ally;sky teal stars;ring echo n6 s1.8;dome echo @both d2.3;aura heal plus @both d2.3;clone echo n4 thin;ring heal n6 s1.5 t.4;>none"
+]
+],
+"Whisper Walker": [
+[
+"Whisper Bolt",
+"a quiet shot that hits again as an echo",
+"cast;ball echo s.9;burst echo t.36 s.5;ball echo t.5 s.7 ghost;burst echo t.86 s.7;>hit r.36"
+],
+[
+"Thrown Voice",
+"a sound leads enemies the wrong way",
+"point;ball echo note lob @c s1;ring echo @c n4 s.7 t.36;mark echo query @all t.5;>turnside* r.4"
+],
+[
+"Wall Slip",
+"step into one wall and out of another",
+"stand blink;wall stone n3 s.5 d1 t-.5;gate echo @me s.75 d1 t-.2;gate echo @a s.75 d1.2;>query*"
+],
+[
+"Echo Double",
+"a copy of you repeats your last move",
+"claw;clone echo n1 d2.2;slash echo @a n3 t0;slash echo @a n3 t.7;>hit"
+],
+[
+"Sky-Blue Stare",
+"your eyes glow and freeze an enemy in place",
+"roar;hold echo eye s1.8;beam echo s1 d1;dome echo @a full;>freeze r.12"
+],
+[
+"Rattle",
+"bones rattle all around and scare enemies",
+"dance;orbit bone bone n8 quick s1.2;ring bone n3 bone;mark bone skull @all;>fear*"
+],
+[
+"Muffle",
+"you and your allies make no sound",
+"sneak +ally;dome dark @both thin;path echo foot;mark echo note @both;>query*"
+],
+[
+"Delayed Strike",
+"the same hit lands again a moment later",
+"punch;burst echo @a s.8;clone echo n1 thin t.5 go;burst echo @a t.8 s1.1;slash echo @a t.75;>hit r.02"
+],
+[
+"Hollow Body",
+"attacks pass through you briefly",
+"calm ghost;clone echo here;ring echo n2;ball steel arrow n1 @me d.1;>query*"
+],
+[
+"Thousand Whispers",
+"echoes of you attack from every side at once",
+"dance z1.4;sky ink stars;clone echo n8 @all;ring echo @far n6 s1.8;slash echo @all n6 t.4 gap.12;burst echo @all t1.2 s1;>down* r1.22"
+]
+],
+"Flarecaster": [
+[
+"Light Lash",
+"whip an enemy with the end of your body",
+"swing;whip auro s1.5;slash auro @a t.3;>hit r.35"
+],
+[
+"Solar Spark",
+"a bright shot that bursts",
+"cast;ball holy star s1.4;burst gold t.36 s1 star;>down r.38"
+],
+[
+"Red Streak",
+"rush through enemies and leave burning light behind",
+"dash;trail red s1.5;path red d2.1;spikes fire flame line n9 s.6;>burn* r.1"
+],
+[
+"Color Burst",
+"red light burns, green weakens and blue freezes",
+"cast;ball red t0;ball green t.4;ball water t.8;burst fire t.36 s.7;burst green t.76 s.7;burst ice t1.16 shard s.8;>hit r.38"
+],
+[
+"Static Glow",
+"enemies close to you get small shocks",
+"calm;dome zap thin;aura zap;zap zap n3 d1.6;>hit* r.3"
+],
+[
+"Light Spiral",
+"coil around an enemy and burn them",
+"spin;wrap auro n5 s1.2;twister red @a s.8;aura fire @a;>burn r.2"
+],
+[
+"Magnetic Pulse",
+"throws armored enemies backward",
+"push;ring arc tall go n4;drain steel d.1;ball steel shield d.1;zone arc @me;>push* r.35"
+],
+[
+"Curtain of Fire",
+"a wall of red light sweeps forward",
+"push;wall red go s1.3;wall red go t.2 s1.3;>burn* r.8"
+],
+[
+"Solar Wind",
+"a burning gust pushes everyone away",
+"roar;wave gold n3 s1.6;swarm gold flame n12;twister gold @a s.9;>push* r.5"
+],
+[
+"Solar Storm",
+"the sky blazes with every color, and lightning strikes all over",
+"raise z1.4;sky auro;zap auro @sky n12 s1.4 d2;burst auro @all star t.6 s1.1;ring auro n4 s1.9;>down* r.6"
+]
+],
+"Veilweaver": [
+[
+"Green Glow",
+"a healing light that follows an ally",
+"pray +ally;orbit green orb n2 @ally;aura heal plus @ally;aura green @ally;>none"
+],
+[
+"Light Curtain",
+"a see-through wall that blocks shots",
+"push;wall auro s1.2 d2.2;ball steel arrow d.1;>push*"
+],
+[
+"Ribbon Wrap",
+"wrap around an ally and take hits for them",
+"calm +ally;wrap green @ally n5 s1.25;dome green @ally thin;>none"
+],
+[
+"Warm Colors",
+"raises your allies’ damage",
+"calm +ally;aura fire orb @ally;aura red up @both;ring fire n2;>none"
+],
+[
+"Clear Night",
+"removes every bad effect from allies",
+"raise +ally;pillar moon @both;sky dark stars;aura moon star @both;>none"
+],
+[
+"Shimmer Shield",
+"bends attacks away from allies",
+"guard +ally;dome auro @both;orbit auro shield n3 @ally;>push* r.9"
+],
+[
+"Guiding Light",
+"a glowing path that speeds up allies",
+"point +ally;path auro;path gold up;orbit gold orb n2;aura wind up @ally;>none"
+],
+[
+"Northern Choir",
+"humming lights give allies Energy back",
+"sing +ally;drift auro note n20;orbit auro orb n6 s1.3;drain water @ally n1 d.1;aura water @ally;>none"
+],
+[
+"First Light",
+"brings a fallen ally back",
+"pray +fallen;sky honey sun gold;pillar holy @ally d1.8;aura gold star @ally t.4;>none"
+],
+[
+"Great Aurora",
+"an aurora fills the sky, healing allies and blinding enemies",
+"raise z1.4 +ally;sky dark auro;rain auro dot n30;aura heal plus @both;pillar auro @both;burst holy @all t.6 s.8;>blind* r.6"
+]
+],
+"Mirage Drifter": [
+[
+"Flicker Shot",
+"a bolt that vanishes, then hits from behind",
+"cast;ball auro s1;ball auro t.5 s.8;burst auro @a t.86 s.8;mark arc query @a t.36 d.5;>hit r.88"
+],
+[
+"See-Through",
+"fade until you’re almost invisible",
+"calm hide;dome wind thin;cloud moon @me thin;>query*"
+],
+[
+"Color Shift",
+"change color and dodge the next hit",
+"dodge;coat rain;clone rain n1 thin;ring rain n2 s.6;>none"
+],
+[
+"False Lights",
+"floating lights lead enemies away",
+"calm;swarm auro n8 @far s1.4;ball auro n5 round slow;>turnside*"
+],
+[
+"Drift Apart",
+"split into three thinner copies",
+"dance;clone auro n2;burst auro @me s.7;>query*"
+],
+[
+"Dazzle",
+"confused enemies attack each other",
+"raise;burst holy @me star s1.2;mark rain query @all;drift rain star;>fight*"
+],
+[
+"Pass Through",
+"slip through an enemy and steal Energy",
+"dash ghost;trail auro s1.4;drain water n14 t.1;aura water t.7;>slow r.1"
+],
+[
+"Bent Light",
+"your whole group looks like the enemy",
+"calm +ally;cloud arc @both d.9;coat steel;mark arc mask @both;clone steel here thin;>query*"
+],
+[
+"Night Swim",
+"fly twice as fast and leave copies of light behind you",
+"dash;trail auro s1.7;clone auro n4 back thin;path auro;>query*"
+],
+[
+"Sky of Illusions",
+"enemies see a false battlefield while you strike from anywhere",
+"dance z1.4;sky arc stars;clone auro n6 @all;zone arc @far s2 star;slash auro @all n5 t.6;orbit rain mask n5 s1.6 d.1;burst auro @all t1.1 star;>down* r1.12"
+]
+]
+}
